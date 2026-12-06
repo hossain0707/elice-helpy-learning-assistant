@@ -978,3 +978,18 @@ Table E1. Principal claim-to-evidence mapping
 Checkpoint ZIP SHA-256: 4d410a78bed78e48aa9d4d0c8f721c199a65d813e051cea202753f283fa4b783. Final notebook SHA-256: 2577d866d6b036e413369fc04cbeb4147610e25b07e9b92e4e555c1bbf080443. All six backup members were rehashed. Hashes detect corruption and support traceability, not independent proof of authorship.
 
 The original completed assessment is unchanged. The report preserves historical distinctions and disclosed scoring sensitivities; no new human validation, architecture experiment, GPU use or fine-tuning was performed. The final PDF, editable DOCX, Markdown source, bibliography, CSV, figures and verification manifest are supplementary review artifacts, not automatically authorized submission attachments.
+
+## Published implementation and evidence
+
+Repository: [elice-helpy-learning-assistant](https://github.com/hossain0707/elice-helpy-learning-assistant)
+
+Evidence snapshot: [2c11cba74615](https://github.com/hossain0707/elice-helpy-learning-assistant/tree/2c11cba7461594bcd7bc3e420425330ab6882de4). This fixed commit identifies the source, selected adapter and records underlying this publication. Later documentation revisions may add links without altering experimental records.
+
+- [Original assessed results](https://github.com/hossain0707/elice-helpy-learning-assistant/tree/2c11cba7461594bcd7bc3e420425330ab6882de4/evidence/original)
+- [Grounded ReAct diagnostic](https://github.com/hossain0707/elice-helpy-learning-assistant/tree/2c11cba7461594bcd7bc3e420425330ab6882de4/research/v1)
+- [Retrieval and end-to-end RAG evidence](https://github.com/hossain0707/elice-helpy-learning-assistant/tree/2c11cba7461594bcd7bc3e420425330ab6882de4/research/rag_v1)
+- [Compact-context diagnostic](https://github.com/hossain0707/elice-helpy-learning-assistant/tree/2c11cba7461594bcd7bc3e420425330ab6882de4/research/compact_v1)
+- [Exact selected adapter and manifest](https://github.com/hossain0707/elice-helpy-learning-assistant/tree/2c11cba7461594bcd7bc3e420425330ab6882de4/selected_adapter)
+- [Editable report and figures](https://github.com/hossain0707/elice-helpy-learning-assistant/tree/main/reports)
+
+Public exports map `enhancements/` to `research/` and `evidence/fresh_run/` to `evidence/original/`. An absolute checkpoint path was replaced by a relative path in the public summary; raw responses, judgments and model files are preserved. The issued assessment template remains private. These links support traceability, not independent proof of scientific correctness or authorship.
