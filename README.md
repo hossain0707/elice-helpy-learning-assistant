@@ -10,9 +10,7 @@ A research-driven educational assistant built around **Qwen3-1.7B LoRA fine-tuni
 
 **[Model on Hugging Face](https://huggingface.co/hossain0909/Helpy-Qwen3-1.7B-LoRA) · [Model card](model_card.md) · [Research report](reports/Helpy_Supplementary_Engineering_Research_Report.pdf) · [Evidence guide](docs/evidence-guide.md)**
 
-![Helpy workflow illustration](assets/workflow.gif)
-
-*Architecture illustration, not live inference or benchmark telemetry.*
+![Helpy workflow](assets/workflow.gif)
 
 ## Engineering highlights
 
