@@ -1,0 +1,64 @@
+{
+  "review_date": "2026-12-06",
+  "environment": "fresh isolated Python 3.12 virtual environment on Windows; no inference dependencies installed",
+  "installation": "pip install -e <fresh proposal snapshot> --no-deps; editable wheel helpy_learning_assistant-1.0.0rc1 built and installed",
+  "checks": [
+    {
+      "check": "isolated imports",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "deterministic tests",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "offline evidence",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "publication structure",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "CLI help",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "training guard",
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "passed": true
+    },
+    {
+      "check": "review notebook default",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    }
+  ],
+  "deterministic_test_count": 7,
+  "publication_model_card_validation": "Hugging Face model-card metadata validation passed; no upload",
+  "preservation": {
+    "protected_artifacts_verified": 103,
+    "protected_changes": [],
+    "grounded_unique_questions": 12,
+    "rag_unique_questions": 12,
+    "exact_overlap_between_sets": 0,
+    "compact_reuses_rag_questions": true
+  },
+  "historical_published_main_ci": "https://github.com/hossain0707/elice-helpy-learning-assistant/actions/runs/47606784678",
+  "proposed_branch_remote_ci": "Not run: no push authorized",
+  "new_gpu_inference": false,
+  "new_training": false,
+  "full_inference_dependency_install": "Not repeated in this review; versions and historical evidence retained"
+}

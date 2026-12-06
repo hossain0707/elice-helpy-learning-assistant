@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "helpy-learning-assistant"
-version = "0.1.0"
+version = "1.0.0rc1"
 description = "Inspectable small-model educational ReAct research prototype"
 requires-python = ">=3.10,<3.13"
 authors = [{name = "MD NAJMUL HOSSAIN"}]

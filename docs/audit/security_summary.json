@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "scope": "All 3 reachable Git commits, 145 unique historical blobs and current worktree; includes PDF/DOCX extracted text and metadata and notebook content",
+  "gitleaks_version": "8.30.1",
+  "gitleaks_release_checksum_verified": true,
+  "gitleaks_findings_history": 6,
+  "gitleaks_findings_worktree": 6,
+  "confirmed_credentials": 0,
+  "finding_classification": "All six generic-api-key findings refer to 64-hex SHA-256 values in tokenizer/checkpoint integrity manifests, not credentials. No blanket allowlist applied.",
+  "redacted_locations": [
+    {
+      "file": "RELEASE_MANIFEST.json",
+      "line": 126,
+      "commit": "b10884d304ce1f04210ff1b04748203d76e23e88",
+      "rule": "generic-api-key"
+    },
+    {
+      "file": "RELEASE_MANIFEST.json",
+      "line": 127,
+      "commit": "b10884d304ce1f04210ff1b04748203d76e23e88",
+      "rule": "generic-api-key"
+    },
+    {
+      "file": "research/v1/backup_receipt.json",
+      "line": 10,
+      "commit": "b10884d304ce1f04210ff1b04748203d76e23e88",
+      "rule": "generic-api-key"
+    },
+    {
+      "file": "research/v1/backup_receipt.json",
+      "line": 11,
+      "commit": "b10884d304ce1f04210ff1b04748203d76e23e88",
+      "rule": "generic-api-key"
+    },
+    {
+      "file": "selected_adapter/integrity_manifest.json",
+      "line": 10,
+      "commit": "b10884d304ce1f04210ff1b04748203d76e23e88",
+      "rule": "generic-api-key"
+    },
+    {
+      "file": "selected_adapter/integrity_manifest.json",
+      "line": 11,
+      "commit": "b10884d304ce1f04210ff1b04748203d76e23e88",
+      "rule": "generic-api-key"
+    }
+  ],
+  "metadata_and_pattern_review": "Email-like matches are CPython attribution/example addresses propagated into corpus/observations. No candidate personal email, credentials, private machine paths or authenticated Jupyter URLs detected.",
+  "sharing_permission": "Unconfirmed for unrestricted redistribution of assessment-derived implementation and evaluation. No new publication authorized.",
+  "limits": [
+    "Pattern and text extraction checks cannot prove absence of all secrets or establish legal sharing permission.",
+    "Binary model tensor contents are integrity checked, not semantically inspected for memorized data.",
+    "OCR was not performed on raster figures. Figures were inspected visually during report preparation."
+  ]
+}

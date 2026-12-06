@@ -1,9 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite the report and exact repository commit when discussing these development results."
-title: "Helpy Learning Assistant"
+title: "Helpy Intelligent Educational AI Assistant"
 type: software
-version: 0.1.0
-date-released: 2026-12-06
+version: 1.0.0rc1
 authors:
   - family-names: "Hossain"
     given-names: "Md Najmul"
