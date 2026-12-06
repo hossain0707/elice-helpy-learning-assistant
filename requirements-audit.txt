@@ -1,0 +1,2 @@
+# CPU-only evidence review and package contract tests. No torch or model required.
+numpy==1.26.4

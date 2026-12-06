@@ -1,0 +1,12 @@
+{
+  "scope": "Public evidence export; issued assessment and operational connection artifacts excluded",
+  "transformations": [
+    {
+      "path": "evidence/original/training_report.json",
+      "source_sha256": "bad48ce9b15b8684cce3b7d6cee461fa195d5bb84ab7bfcd1f4284bc6638565e",
+      "change": "Removed machine-specific best_checkpoint; best_checkpoint_relative retained."
+    }
+  ],
+  "research_paths": "Private enhancements/ corresponds to public research/; evidence/fresh_run/ corresponds to evidence/original/",
+  "judgment_scope": "Existing AI-assisted judgments; no independent human adjudication or new inference"
+}

@@ -1,0 +1,24 @@
+{
+  "cutoffs": [
+    1,
+    3,
+    5
+  ],
+  "rrf_constant": 60,
+  "candidate_depth": 20,
+  "rerank_depth": 10,
+  "thread_count": 4,
+  "latency": "Three warm-cache query repeats, median per query; cold load/build separately. Cross-encoder scored once per query.",
+  "models": [
+    "sentence-transformers/all-MiniLM-L6-v2",
+    "intfloat/e5-small-v2"
+  ],
+  "reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "selection": "Choose a CPU shortlist using judged nDCG@3 and Recall@3 with latency; label as development selection. No independent population generalization.",
+  "frozen_hashes": {
+    "corpus.json": "659cdf05cfd7f2269081d4dc10a1fc36be25b32fef834e7e9a7f6c3ce6e17905",
+    "passage_judgments.json": "2d0095564988a9ab71669fbff9953531c6dfd1eeca5278a993bd6113109ea5a4",
+    "expanded/corpus.json": "8d0b2b442afa8f08e7573f6352e79c655674ca3cee2aca4c7e28761d44698480",
+    "expanded/judgments.json": "4e89e8159fff31bf5c056d42095517da497967f4cbb7e0fe6bb8bc3bcb19fb3d"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/python/cpython/a8d15704295419e94f06e1e0727839113faabbf7/Doc/tutorial/datastructures.rst",
+    "title": "tutorial/datastructures.rst",
+    "author": "Python Software Foundation and contributors",
+    "revision": "a8d15704295419e94f06e1e0727839113faabbf7",
+    "license": "PSF License Version 2 and applicable documentation notices; see PYTHON_LICENSE.txt",
+    "subject": "Python and statistics",
+    "topic": "data structures",
+    "difficulty": "introductory to intermediate",
+    "sha256": "829ddc43d850031376659a6e0a4fe6227df2964c1ca9a60ad2bd47178dc525ac"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python/cpython/a8d15704295419e94f06e1e0727839113faabbf7/Doc/tutorial/controlflow.rst",
+    "title": "tutorial/controlflow.rst",
+    "author": "Python Software Foundation and contributors",
+    "revision": "a8d15704295419e94f06e1e0727839113faabbf7",
+    "license": "PSF License Version 2 and applicable documentation notices; see PYTHON_LICENSE.txt",
+    "subject": "Python and statistics",
+    "topic": "control flow",
+    "difficulty": "introductory to intermediate",
+    "sha256": "0617651e606292c966a78ccf1b9e5cbfa3b679e4780c9d92f06e3fc13807c252"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python/cpython/a8d15704295419e94f06e1e0727839113faabbf7/Doc/tutorial/errors.rst",
+    "title": "tutorial/errors.rst",
+    "author": "Python Software Foundation and contributors",
+    "revision": "a8d15704295419e94f06e1e0727839113faabbf7",
+    "license": "PSF License Version 2 and applicable documentation notices; see PYTHON_LICENSE.txt",
+    "subject": "Python and statistics",
+    "topic": "errors and exceptions",
+    "difficulty": "introductory to intermediate",
+    "sha256": "d3294a9ce0fc15ca976e3c6644914b8b0b88da3019e96137ae44401edbbdbcc3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python/cpython/a8d15704295419e94f06e1e0727839113faabbf7/Doc/library/statistics.rst",
+    "title": "library/statistics.rst",
+    "author": "Python Software Foundation and contributors",
+    "revision": "a8d15704295419e94f06e1e0727839113faabbf7",
+    "license": "PSF License Version 2 and applicable documentation notices; see PYTHON_LICENSE.txt",
+    "subject": "Python and statistics",
+    "topic": "statistics",
+    "difficulty": "introductory to intermediate",
+    "sha256": "2d52b2fdbbdf28adb2a189d85fc1f04caab2af074bbad57d05ece679ed0683b8"
+  }
+]

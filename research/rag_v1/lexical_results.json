@@ -1,0 +1,336 @@
+{
+  "lexical": {
+    "records": [
+      {
+        "query": "How can I add an item to the end of a Python list?",
+        "top3": [
+          "C0001",
+          "C0004",
+          "C0002"
+        ],
+        "recall3": 0.25,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7653606369886217,
+        "latency_s": 0.013404299999820068
+      },
+      {
+        "query": "How do I remove and return the last list item?",
+        "top3": [
+          "C0001",
+          "C0002",
+          "C0004"
+        ],
+        "recall3": 0.5,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7039180890341347,
+        "latency_s": 0.010141699996893294
+      },
+      {
+        "query": "How does a shallow list copy differ from sharing the same list?",
+        "top3": [
+          "C0002",
+          "C0021",
+          "C0001"
+        ],
+        "recall3": 1.0,
+        "precision3": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "latency_s": 0.008203099998354446
+      },
+      {
+        "query": "How can a for loop access both index and element?",
+        "top3": [
+          "C0004",
+          "C0015",
+          "C0023"
+        ],
+        "recall3": 1.0,
+        "precision3": 0.3333333333333333,
+        "mrr": 0.5,
+        "ndcg3": 0.6309297535714575,
+        "latency_s": 0.008488999999826774
+      },
+      {
+        "query": "Why should I avoid a mutable default argument?",
+        "top3": [
+          "C0033",
+          "C0034",
+          "C0073"
+        ],
+        "recall3": 0.5,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7653606369886217,
+        "latency_s": 0.005295199996908195
+      },
+      {
+        "query": "What do break and continue do inside loops?",
+        "top3": [
+          "C0023",
+          "C0057",
+          "C0024"
+        ],
+        "recall3": 1.0,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.9197207891481876,
+        "latency_s": 0.005532900002435781
+      },
+      {
+        "query": "How are arbitrary positional arguments collected?",
+        "top3": [
+          "C0037",
+          "C0041",
+          "C0040"
+        ],
+        "recall3": 0.5,
+        "precision3": 0.6666666666666666,
+        "mrr": 0.5,
+        "ndcg3": 0.5307212739772434,
+        "latency_s": 0.004633999997167848
+      },
+      {
+        "query": "How do I handle a division by zero exception?",
+        "top3": [
+          "C0053",
+          "C0054",
+          "C0049"
+        ],
+        "recall3": 0.6666666666666666,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7039180890341347,
+        "latency_s": 0.008311400000820868
+      },
+      {
+        "query": "When is a finally block executed?",
+        "top3": [
+          "C0057",
+          "C0058",
+          "C0050"
+        ],
+        "recall3": 0.6666666666666666,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7653606369886217,
+        "latency_s": 0.005038099996454548
+      },
+      {
+        "query": "How can I deliberately raise an exception?",
+        "top3": [
+          "C0054",
+          "C0055",
+          "C0052"
+        ],
+        "recall3": 0.5,
+        "precision3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "latency_s": 0.007381099996564444
+      },
+      {
+        "query": "How does median handle an even number of observations?",
+        "top3": [
+          "C0066",
+          "C0024",
+          "C0067"
+        ],
+        "recall3": 0.3333333333333333,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7039180890341347,
+        "latency_s": 0.007211900003312621
+      },
+      {
+        "query": "How do sample and population variance differ?",
+        "top3": [
+          "C0071",
+          "C0062",
+          "C0072"
+        ],
+        "recall3": 0.5,
+        "precision3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "latency_s": 0.005437899999378715
+      }
+    ],
+    "means": {
+      "recall3": 0.6180555555555556,
+      "precision3": 0.6666666666666666,
+      "mrr": 0.9166666666666666,
+      "ndcg3": 0.7907673328970964,
+      "latency_s": 0.007423383332328133
+    }
+  },
+  "bm25": {
+    "records": [
+      {
+        "query": "How can I add an item to the end of a Python list?",
+        "top3": [
+          "C0001",
+          "C0004",
+          "C0002"
+        ],
+        "recall3": 0.25,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7653606369886217,
+        "latency_s": 0.013876899996830616
+      },
+      {
+        "query": "How do I remove and return the last list item?",
+        "top3": [
+          "C0001",
+          "C0009",
+          "C0004"
+        ],
+        "recall3": 0.75,
+        "precision3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "latency_s": 0.014942399997380562
+      },
+      {
+        "query": "How does a shallow list copy differ from sharing the same list?",
+        "top3": [
+          "C0002",
+          "C0021",
+          "C0006"
+        ],
+        "recall3": 1.0,
+        "precision3": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "latency_s": 0.016415500002040062
+      },
+      {
+        "query": "How can a for loop access both index and element?",
+        "top3": [
+          "C0004",
+          "C0015",
+          "C0006"
+        ],
+        "recall3": 1.0,
+        "precision3": 0.3333333333333333,
+        "mrr": 0.5,
+        "ndcg3": 0.6309297535714575,
+        "latency_s": 0.012286400000448339
+      },
+      {
+        "query": "Why should I avoid a mutable default argument?",
+        "top3": [
+          "C0034",
+          "C0033",
+          "C0073"
+        ],
+        "recall3": 0.5,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7653606369886217,
+        "latency_s": 0.00684950000140816
+      },
+      {
+        "query": "What do break and continue do inside loops?",
+        "top3": [
+          "C0023",
+          "C0057",
+          "C0024"
+        ],
+        "recall3": 1.0,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.9197207891481876,
+        "latency_s": 0.008613800004241057
+      },
+      {
+        "query": "How are arbitrary positional arguments collected?",
+        "top3": [
+          "C0037",
+          "C0040",
+          "C0041"
+        ],
+        "recall3": 0.5,
+        "precision3": 0.6666666666666666,
+        "mrr": 0.5,
+        "ndcg3": 0.5307212739772434,
+        "latency_s": 0.005718299995351117
+      },
+      {
+        "query": "How do I handle a division by zero exception?",
+        "top3": [
+          "C0053",
+          "C0049",
+          "C0058"
+        ],
+        "recall3": 1.0,
+        "precision3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "latency_s": 0.009098799993807916
+      },
+      {
+        "query": "When is a finally block executed?",
+        "top3": [
+          "C0057",
+          "C0058",
+          "C0050"
+        ],
+        "recall3": 0.6666666666666666,
+        "precision3": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg3": 0.7653606369886217,
+        "latency_s": 0.0047844000000623055
+      },
+      {
+        "query": "How can I deliberately raise an exception?",
+        "top3": [
+          "C0052",
+          "C0054",
+          "C0055"
+        ],
+        "recall3": 0.5,
+        "precision3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "latency_s": 0.008619899999757763
+      },
+      {
+        "query": "How does median handle an even number of observations?",
+        "top3": [
+          "C0066",
+          "C0024",
+          "C0048"
+        ],
+        "recall3": 0.16666666666666666,
+        "precision3": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg3": 0.46927872602275644,
+        "latency_s": 0.009497300001385156
+      },
+      {
+        "query": "How do sample and population variance differ?",
+        "top3": [
+          "C0062",
+          "C0071",
+          "C0072"
+        ],
+        "recall3": 0.5,
+        "precision3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "latency_s": 0.005768000002717599
+      }
+    ],
+    "means": {
+      "recall3": 0.6527777777777778,
+      "precision3": 0.6944444444444444,
+      "mrr": 0.9166666666666666,
+      "ndcg3": 0.8205610378071259,
+      "latency_s": 0.009705933332952554
+    }
+  }
+}

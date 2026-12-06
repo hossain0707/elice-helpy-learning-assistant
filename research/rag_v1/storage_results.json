@@ -1,0 +1,20 @@
+{
+  "faiss": {
+    "build_s": 0.0010891999991144985,
+    "index_bytes": 129069,
+    "mean_query_s": 6.178499976764822e-05
+  },
+  "qdrant": {
+    "build_s": 0.7225286999964737,
+    "index_bytes": 356944,
+    "mean_query_s": 0.0008374408337355514
+  },
+  "numpy": {
+    "index_bytes": 129024,
+    "mean_query_s": 4.345666657172842e-05
+  },
+  "probes": 12,
+  "rows": 84,
+  "top3_equivalence": true,
+  "process_rss_bytes": 106463232
+}

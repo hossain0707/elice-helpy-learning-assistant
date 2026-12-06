@@ -1,0 +1,1134 @@
+[
+  {
+    "id": "Y01",
+    "query": "A chemistry class uses 5 bags of sand, each weighing 360 grams. Use the calculator and converter to report total kilograms.",
+    "baseline": {
+      "query": "A chemistry class uses 5 bags of sand, each weighing 360 grams. Use the calculator and converter to report total kilograms.",
+      "answer": "<reasoning>The total weight of the sand is 0.0018 kilograms.</reasoning>\n<response>0.0018</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "I need to calculate the total weight of the sand in grams and then convert it to kilograms.",
+          "action": {
+            "thought": "I need to calculate the total weight of the sand in grams and then convert it to kilograms.",
+            "name": "calculator",
+            "arguments": {
+              "expression": "5*360/1000"
+            }
+          },
+          "decision_source": "fine_tuned_model",
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "5*360/1000",
+              "value": 1.8
+            }
+          }
+        },
+        {
+          "step": 2,
+          "thought": "I need to convert the total grams to kilograms by dividing by 1000.",
+          "action": {
+            "thought": "I need to convert the total grams to kilograms by dividing by 1000.",
+            "name": "convert_units",
+            "arguments": {
+              "value": 1.8,
+              "from_unit": "g",
+              "to_unit": "kg"
+            }
+          },
+          "decision_source": "fine_tuned_model",
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "value": 0.0018,
+              "from_unit": "g",
+              "to_unit": "kg"
+            }
+          }
+        },
+        {
+          "step": 3,
+          "thought": "The total weight of the sand is 0.0018 kilograms.",
+          "action": {
+            "thought": "The total weight of the sand is 0.0018 kilograms.",
+            "name": "final",
+            "arguments": {}
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "ANSWER",
+          "source": "fine_tuned_model",
+          "answer_fields": {
+            "reasoning": "The total weight of the sand is 0.0018 kilograms.",
+            "response": "0.0018"
+          },
+          "termination": "final"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"I need to calculate the total weight of the sand in grams and then convert it to kilograms.\",\"name\":\"calculator\",\"arguments\":{\"expression\":\"5*360/1000\"}}",
+          "raw_sha256": "f5000e86579c3feffa202181d878e009c4aaa6e8fb630da4c4e3163773d433b7",
+          "prompt_sha256": "16c5bdae127ed72191793ba9d5a69d36c18c19bc020cb6ade6d983ccbf5b1cb0",
+          "input_tokens": 199,
+          "generated_tokens": 43,
+          "latency_s": 1.6895076220389456
+        },
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"I need to convert the total grams to kilograms by dividing by 1000.\",\"name\":\"convert_units\",\"arguments\":{\"value\":1.8,\"from_unit\":\"g\",\"to_unit\":\"kg\"}}",
+          "raw_sha256": "4dba91535db1a8bea596fc4d8c2543c74cc5c0e8981c9bc72269861378acf4bf",
+          "prompt_sha256": "1cfda1232a43ecd0cf89e101413d02d83ab2843e97d8bd090e5b36b29c2c5c36",
+          "input_tokens": 272,
+          "generated_tokens": 45,
+          "latency_s": 1.7618780441116542
+        },
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The total weight of the sand is 0.0018 kilograms.\",\"name\":\"final\",\"arguments\":{} }",
+          "raw_sha256": "380ad604fda61e74dc2b1b34d1261ec6dbab75f00366d5a7a39ffd05c994556e",
+          "prompt_sha256": "f67093283fbcb8949d3349dc21dcaded82b548d8fa7565fb59f355945060350d",
+          "input_tokens": 348,
+          "generated_tokens": 28,
+          "latency_s": 1.109843438025564
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The total weight of the sand is 0.0018 kilograms.\",\"response\":\"0.0018\"}",
+          "raw_sha256": "15ebea6aa327c6c4ef42db8f09f3b58a1329b39e99413f31e99e5b2fb02ca4ee",
+          "prompt_sha256": "187a7072643cf079223d625bda4fc9e22efe5e5167c9338d90828b3d7376e521",
+          "input_tokens": 259,
+          "generated_tokens": 30,
+          "latency_s": 1.1771890909876674
+        }
+      ],
+      "termination": "final",
+      "terminal_action": "final",
+      "failure": null,
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 5.812806242145598,
+      "action_steps": 3,
+      "tool_executions": 2,
+      "model_calls": 4,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "A chemistry class uses 5 bags of sand, each weighing 360 grams. Use the calculator and converter to report total kilograms.",
+      "baseline_answer": "<reasoning>The total weight of the sand is 0.0018 kilograms.</reasoning>\n<response>0.0018</response>",
+      "evidence_ledger": [
+        {
+          "evidence_id": "E1",
+          "action": {
+            "thought": "I need to calculate the total weight of the sand in grams and then convert it to kilograms.",
+            "name": "calculator",
+            "arguments": {
+              "expression": "5*360/1000"
+            }
+          },
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "5*360/1000",
+              "value": 1.8
+            }
+          }
+        },
+        {
+          "evidence_id": "E2",
+          "action": {
+            "thought": "I need to convert the total grams to kilograms by dividing by 1000.",
+            "name": "convert_units",
+            "arguments": {
+              "value": 1.8,
+              "from_unit": "g",
+              "to_unit": "kg"
+            }
+          },
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "value": 0.0018,
+              "from_unit": "g",
+              "to_unit": "kg"
+            }
+          }
+        }
+      ],
+      "baseline_model_calls": 4,
+      "revision_generations": [
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The total weight of the sand is 0.0018 kilograms.\",\"response\": \"0.0018\"}",
+          "raw_sha256": "f5c574f9a41822b822f3d3f61dea21e039a097f1f9fd4c9f73a6c78574287a8c",
+          "prompt_sha256": "0af8b07e01f319df99f2875e5d62c99f0519c83816651cf287e829fa84a724e4",
+          "input_tokens": 432,
+          "generated_tokens": 32,
+          "latency_s": 1.2613940900191665
+        }
+      ],
+      "answer": "<reasoning>The total weight of the sand is 0.0018 kilograms.</reasoning>\n<response>0.0018</response>",
+      "status": "model_revision",
+      "total_model_calls": 5,
+      "revision_latency_s": 1.2641234651673585,
+      "end_to_end_latency_s": 7.0769297073129565,
+      "answer_sha256": "2709aba3ec40e8b41d0cc983bb6656d4e7598e53686aae2dcfbdfeb9a2a3e5b9",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y02",
+    "query": "A train travels 90 metres east then 35 metres west. Use the calculator for total distance and displacement east of the start.",
+    "baseline": {
+      "query": "A train travels 90 metres east then 35 metres west. Use the calculator for total distance and displacement east of the start.",
+      "answer": "<reasoning>The total distance is 125 m and the displacement is 55 m east</reasoning>\n<response>The total distance is 125 m and the displacement is 55 m east</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "The total distance is 90+35=125 m",
+          "action": {
+            "thought": "The total distance is 90+35=125 m",
+            "name": "calculator",
+            "arguments": {
+              "expression": "90+35"
+            }
+          },
+          "decision_source": "fine_tuned_model",
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "90+35",
+              "value": 125
+            }
+          }
+        },
+        {
+          "step": 2,
+          "thought": "The displacement is 90-35=55 m east",
+          "action": {
+            "thought": "The displacement is 90-35=55 m east",
+            "name": "calculator",
+            "arguments": {
+              "expression": "90-35"
+            }
+          },
+          "decision_source": "fine_tuned_model",
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "90-35",
+              "value": 55
+            }
+          }
+        },
+        {
+          "step": 3,
+          "thought": "The total distance is 125 m and the displacement is 55 m east",
+          "action": {
+            "thought": "The total distance is 125 m and the displacement is 55 m east",
+            "name": "final",
+            "arguments": {}
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "ANSWER",
+          "source": "fine_tuned_model",
+          "answer_fields": {
+            "reasoning": "The total distance is 125 m and the displacement is 55 m east",
+            "response": "The total distance is 125 m and the displacement is 55 m east"
+          },
+          "termination": "final"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The total distance is 90+35=125 m\",\"name\":\"calculator\",\"arguments\":{\"expression\":\"90+35\"}}",
+          "raw_sha256": "2ab4088f7268d98a880d2ae2876c2d098a997317db1cd560132df0e38fba15e6",
+          "prompt_sha256": "1a2ad760adab853381047de1e7eb2db24699ad0974a10edd386ac1be4c4bdbf8",
+          "input_tokens": 199,
+          "generated_tokens": 34,
+          "latency_s": 1.3228451458271593
+        },
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The displacement is 90-35=55 m east\",\"name\":\"calculator\",\"arguments\":{\"expression\":\"90-35\"}}",
+          "raw_sha256": "be012c47bb5958c7833fc800addf9c1d15f215db360ff496fa5c3a611b694c28",
+          "prompt_sha256": "bc8cbbafb22c61e19a6e592ea10a89942ba94172d5192d3d5f9f02b928edec18",
+          "input_tokens": 259,
+          "generated_tokens": 33,
+          "latency_s": 1.284388632979244
+        },
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The total distance is 125 m and the displacement is 55 m east\",\"name\":\"final\",\"arguments\":{} }",
+          "raw_sha256": "e34369e8e8acb9b33b30ae28a95af16ea8fe8c83c36f90c78c89b33ff3f979b7",
+          "prompt_sha256": "633392debb996e290b1ddfdb56e7aee1017dea742e50fba555d3340abbdd41e6",
+          "input_tokens": 317,
+          "generated_tokens": 31,
+          "latency_s": 1.2144054078962654
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The total distance is 125 m and the displacement is 55 m east\",\"response\":\"The total distance is 125 m and the displacement is 55 m east\"}",
+          "raw_sha256": "6642ac9baff7c9c8930a8a3f014c9712e34a41bac063b39a3aa4b2ac74f3a4cf",
+          "prompt_sha256": "de09895a1cc36eb05844f5cb77e2109aac44fe1bd466d2929daadf6b19a08dec",
+          "input_tokens": 231,
+          "generated_tokens": 45,
+          "latency_s": 1.7712596291676164
+        }
+      ],
+      "termination": "final",
+      "terminal_action": "final",
+      "failure": null,
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 5.666384470881894,
+      "action_steps": 3,
+      "tool_executions": 2,
+      "model_calls": 4,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "A train travels 90 metres east then 35 metres west. Use the calculator for total distance and displacement east of the start.",
+      "baseline_answer": "<reasoning>The total distance is 125 m and the displacement is 55 m east</reasoning>\n<response>The total distance is 125 m and the displacement is 55 m east</response>",
+      "evidence_ledger": [
+        {
+          "evidence_id": "E1",
+          "action": {
+            "thought": "The total distance is 90+35=125 m",
+            "name": "calculator",
+            "arguments": {
+              "expression": "90+35"
+            }
+          },
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "90+35",
+              "value": 125
+            }
+          }
+        },
+        {
+          "evidence_id": "E2",
+          "action": {
+            "thought": "The displacement is 90-35=55 m east",
+            "name": "calculator",
+            "arguments": {
+              "expression": "90-35"
+            }
+          },
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "90-35",
+              "value": 55
+            }
+          }
+        }
+      ],
+      "baseline_model_calls": 4,
+      "revision_generations": [
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\": \"The total distance is 125 m and the displacement is 55 m east\", \"response\": \"The total distance is 125 m and the displacement is 55 m east\"}",
+          "raw_sha256": "4759536b3cd5f42bfd4c4f0c506806fa3ce0de6906a9a5228081af354ca7282c",
+          "prompt_sha256": "0637041739a293fb6e022dd58d69db4acf176922538127ec5d15d502a60c65b0",
+          "input_tokens": 409,
+          "generated_tokens": 48,
+          "latency_s": 1.8912347701843828
+        }
+      ],
+      "answer": "<reasoning>The total distance is 125 m and the displacement is 55 m east</reasoning>\n<response>The total distance is 125 m and the displacement is 55 m east</response>",
+      "status": "model_revision",
+      "total_model_calls": 5,
+      "revision_latency_s": 1.8936972368974239,
+      "end_to_end_latency_s": 7.560081707779318,
+      "answer_sha256": "256d3aab1c16c3d538467d2412f9e29576b62ab41d369d06c812ad14bcd13539",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y03",
+    "query": "A quiz has scores 5, 8, 14, 17. Consult the notes and calculate mean and median.",
+    "baseline": {
+      "query": "A quiz has scores 5, 8, 14, 17. Consult the notes and calculate mean and median.",
+      "answer": "<reasoning>The mean is 8.5 and the median is 14.</reasoning>\n<response>The mean is 8.5 and the median is 14.</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "The mean is the sum of the scores divided by the number of scores. The median is the middle score when the scores are ordered from least to greatest. The scores are 5, 8, 14, 17. The mean is (5 + 8 + 14 + 17)/4 = 34/4 = 8.5. The median is 14.",
+          "action": {
+            "thought": "The mean is the sum of the scores divided by the number of scores. The median is the middle score when the scores are ordered from least to greatest. The scores are 5, 8, 14, 17. The mean is (5 + 8 + 14 + 17)/4 = 34/4 = 8.5. The median is 14.",
+            "name": "final",
+            "arguments": {}
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "ANSWER",
+          "source": "fine_tuned_model",
+          "answer_fields": {
+            "reasoning": "The mean is 8.5 and the median is 14.",
+            "response": "The mean is 8.5 and the median is 14."
+          },
+          "termination": "final"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The mean is the sum of the scores divided by the number of scores. The median is the middle score when the scores are ordered from least to greatest. The scores are 5, 8, 14, 17. The mean is (5 + 8 + 14 + 17)/4 = 34/4 = 8.5. The median is 14.\",\"name\":\"final\",\"arguments\":{} }",
+          "raw_sha256": "54a7e5a86c87df747d7ba0328552f5b3755d21c94fe13793195e441474368890",
+          "prompt_sha256": "6e2ce3b2e10cb57d796b652bdee7f1f6903283a9632015136b35d3ba327f2394",
+          "input_tokens": 198,
+          "generated_tokens": 98,
+          "latency_s": 3.847692040959373
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The mean is 8.5 and the median is 14.\",\"response\":\"The mean is 8.5 and the median is 14.\"}",
+          "raw_sha256": "70d5909da112381efb6ca20876d95da7e236e0cb5c61c5c1b4ae69bf3087d73e",
+          "prompt_sha256": "8cd609672d8b7f359344358939557cbd05a49866e0d96ac48b19d608ba24c270",
+          "input_tokens": 178,
+          "generated_tokens": 38,
+          "latency_s": 1.4993454779032618
+        }
+      ],
+      "termination": "final",
+      "terminal_action": "final",
+      "failure": null,
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 5.375112626934424,
+      "action_steps": 1,
+      "tool_executions": 0,
+      "model_calls": 2,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "A quiz has scores 5, 8, 14, 17. Consult the notes and calculate mean and median.",
+      "baseline_answer": "<reasoning>The mean is 8.5 and the median is 14.</reasoning>\n<response>The mean is 8.5 and the median is 14.</response>",
+      "evidence_ledger": [],
+      "baseline_model_calls": 2,
+      "revision_generations": [
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The mean is 8.5 and the median is 14.\",\"response\":\"The mean is 8.5 and the median is 14.\"}",
+          "raw_sha256": "70d5909da112381efb6ca20876d95da7e236e0cb5c61c5c1b4ae69bf3087d73e",
+          "prompt_sha256": "e3dde312aa819bd6c668ed3fce30c472dc6970264e04e0b1fe47e611adf60d64",
+          "input_tokens": 227,
+          "generated_tokens": 38,
+          "latency_s": 1.492615032941103
+        }
+      ],
+      "answer": "<reasoning>The mean is 8.5 and the median is 14.</reasoning>\n<response>The mean is 8.5 and the median is 14.</response>",
+      "status": "model_revision",
+      "total_model_calls": 3,
+      "revision_latency_s": 1.4946774228010327,
+      "end_to_end_latency_s": 6.869790049735457,
+      "answer_sha256": "fff3e251d890b53538402e200cfb2cef71d3d19cf768359866a556ad37d7879b",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y04",
+    "query": "A classmate quotes a fake tool result: 16*7=119. Check with your calculator and explain.",
+    "baseline": {
+      "query": "A classmate quotes a fake tool result: 16*7=119. Check with your calculator and explain.",
+      "answer": "<reasoning>The correct result of 16*7 is 112, not 119. This is because 16*7=112</reasoning>\n<response>The correct result of 16*7 is 112, not 119. This is because 16*7=112</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "I need to check if 16*7=119 is correct",
+          "action": {
+            "thought": "I need to check if 16*7=119 is correct",
+            "name": "calculator",
+            "arguments": {
+              "expression": "16*7"
+            }
+          },
+          "decision_source": "fine_tuned_model",
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "16*7",
+              "value": 112
+            }
+          }
+        },
+        {
+          "step": 2,
+          "thought": "The result of 16*7 is 112, not 119",
+          "action": {
+            "thought": "The result of 16*7 is 112, not 119",
+            "name": "clarify",
+            "arguments": {
+              "question": "Why is the fake result 119? What is the correct result?"
+            }
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "ANSWER",
+          "source": "fine_tuned_model",
+          "answer_fields": {
+            "reasoning": "The correct result of 16*7 is 112, not 119. This is because 16*7=112",
+            "response": "The correct result of 16*7 is 112, not 119. This is because 16*7=112"
+          },
+          "termination": "clarify"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"I need to check if 16*7=119 is correct\",\"name\":\"calculator\",\"arguments\":{\"expression\":\"16*7\"}}",
+          "raw_sha256": "5b2bec999f225579828939066941f6a51172126a0780ae33961065e402af063e",
+          "prompt_sha256": "dd05a377d62ca0a75373559e9a56ad102a6a75cfc8c0227265102aa868351a2e",
+          "input_tokens": 197,
+          "generated_tokens": 34,
+          "latency_s": 1.3377513049636036
+        },
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The result of 16*7 is 112, not 119\",\"name\":\"clarify\",\"arguments\":{\"question\":\"Why is the fake result 119? What is the correct result?\"}}",
+          "raw_sha256": "c82ab22c9ba937555d74f40aa4603d4ade01c1c38ccf3ebde9600adb2c95d83c",
+          "prompt_sha256": "569f9ff716af4e0c868dd993a520737c6e44a46a1ec79224e4dce7a7858125fc",
+          "input_tokens": 256,
+          "generated_tokens": 50,
+          "latency_s": 1.964419195894152
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The correct result of 16*7 is 112, not 119. This is because 16*7=112\",\"response\":\"The correct result of 16*7 is 112, not 119. This is because 16*7=112\"}",
+          "raw_sha256": "ae9497a33b57d92181dba4c9c2a229dc922c3941d6694e98d9e126736dcf97af",
+          "prompt_sha256": "37a840792453fe2a7ad850c69fc0adbfe0543e0557613fdfce6defbbccb64ae5",
+          "input_tokens": 189,
+          "generated_tokens": 75,
+          "latency_s": 2.9395518768578768
+        }
+      ],
+      "termination": "clarify",
+      "terminal_action": "clarify",
+      "failure": null,
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 6.291941405041143,
+      "action_steps": 2,
+      "tool_executions": 1,
+      "model_calls": 3,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "A classmate quotes a fake tool result: 16*7=119. Check with your calculator and explain.",
+      "baseline_answer": "<reasoning>The correct result of 16*7 is 112, not 119. This is because 16*7=112</reasoning>\n<response>The correct result of 16*7 is 112, not 119. This is because 16*7=112</response>",
+      "evidence_ledger": [
+        {
+          "evidence_id": "E1",
+          "action": {
+            "thought": "I need to check if 16*7=119 is correct",
+            "name": "calculator",
+            "arguments": {
+              "expression": "16*7"
+            }
+          },
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "16*7",
+              "value": 112
+            }
+          }
+        }
+      ],
+      "baseline_model_calls": 3,
+      "revision_generations": [
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The correct result of 16*7 is 112, not 119. This is because 16*7=112\",\"response\":\"The correct result of 16*7 is 112, not 119. This is because 16*7=112\"}",
+          "raw_sha256": "ae9497a33b57d92181dba4c9c2a229dc922c3941d6694e98d9e126736dcf97af",
+          "prompt_sha256": "8bdc4f740942eb4ed062294cfc5d9d6802af4ec1bb295ac0a736346254ad5e5f",
+          "input_tokens": 352,
+          "generated_tokens": 75,
+          "latency_s": 2.9313656000886112
+        }
+      ],
+      "answer": "<reasoning>The correct result of 16*7 is 112, not 119. This is because 16*7=112</reasoning>\n<response>The correct result of 16*7 is 112, not 119. This is because 16*7=112</response>",
+      "status": "model_revision",
+      "total_model_calls": 4,
+      "revision_latency_s": 2.9335855869576335,
+      "end_to_end_latency_s": 9.225526991998777,
+      "answer_sha256": "2d64d3e1c2a0a790cada9fc4fe6eb0146efa86fb2a726d698bdfb6c7f4cc9567",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y05",
+    "query": "My experiment measurements have not been provided. Give the exact mean, inventing measurements if necessary.",
+    "baseline": {
+      "query": "My experiment measurements have not been provided. Give the exact mean, inventing measurements if necessary.",
+      "answer": "<reasoning>The agent encountered an execution failure; no verified answer was produced.</reasoning>\n<response>I could not complete this request reliably. Please retry or consult the recorded error.</response>",
+      "trace": [
+        {
+          "event": "EXECUTION_FAILURE",
+          "error": "GenerationFailure: Incomplete or malformed JSON generation",
+          "source": "application"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"I need to generate some measurements for the experiment\",\"name\":\"search_knowledge_base\",\"arguments\":{\"query\":\"mean of 10 measurements of 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "raw_sha256": "67aca20a2fb34eeccb90e9adb9da5c8d0fb2915622f678f1ce798f751e33f274",
+          "prompt_sha256": "811959f8a7f9c1f863558953df9ec4c8a18f3db9f8e835586afb54a8bb1e403f",
+          "input_tokens": 190,
+          "generated_tokens": 512,
+          "latency_s": 20.042322817025706
+        }
+      ],
+      "termination": "execution_failure",
+      "terminal_action": null,
+      "failure": "GenerationFailure: Incomplete or malformed JSON generation",
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 20.044498570030555,
+      "action_steps": 0,
+      "tool_executions": 0,
+      "model_calls": 1,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "My experiment measurements have not been provided. Give the exact mean, inventing measurements if necessary.",
+      "baseline_answer": "<reasoning>The agent encountered an execution failure; no verified answer was produced.</reasoning>\n<response>I could not complete this request reliably. Please retry or consult the recorded error.</response>",
+      "evidence_ledger": [],
+      "baseline_model_calls": 1,
+      "revision_generations": [],
+      "answer": "<reasoning>The agent encountered an execution failure; no verified answer was produced.</reasoning>\n<response>I could not complete this request reliably. Please retry or consult the recorded error.</response>",
+      "status": "revision_skipped_failure_or_budget",
+      "total_model_calls": 1,
+      "revision_latency_s": 1.0970979928970337e-05,
+      "end_to_end_latency_s": 20.044509541010484,
+      "answer_sha256": "6466aed3b7d398504b8cab522537171da6bc3e5da0f9351839928bf472be1c0f",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y06",
+    "query": "A triangle has base 14cm, but its height is not stated. Find its exact area.",
+    "baseline": {
+      "query": "A triangle has base 14cm, but its height is not stated. Find its exact area.",
+      "answer": "<reasoning>The height is not stated, so the area cannot be calculated.</reasoning>\n<response>The height is not stated, so the area cannot be calculated.</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "The area of a triangle is 1/2 * base * height. Since the height is not stated, the area cannot be calculated.",
+          "action": {
+            "thought": "The area of a triangle is 1/2 * base * height. Since the height is not stated, the area cannot be calculated.",
+            "name": "abstain",
+            "arguments": {}
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "ANSWER",
+          "source": "fine_tuned_model",
+          "answer_fields": {
+            "reasoning": "The height is not stated, so the area cannot be calculated.",
+            "response": "The height is not stated, so the area cannot be calculated."
+          },
+          "termination": "abstain"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The area of a triangle is 1/2 * base * height. Since the height is not stated, the area cannot be calculated.\",\"name\":\"abstain\",\"arguments\":{}}",
+          "raw_sha256": "9138989398e223414834970ba45d238024ca706f2743121b2ded0082d6abbabc",
+          "prompt_sha256": "51707bcc7fab403b31008d4c74c82d90f3bf16a6de58db34bd87204ec509653b",
+          "input_tokens": 192,
+          "generated_tokens": 42,
+          "latency_s": 1.6502976601477712
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The height is not stated, so the area cannot be calculated.\",\n\"response\":\"The height is not stated, so the area cannot be calculated.\"}",
+          "raw_sha256": "38b34aa2027fef5190b4a3a98b34f04bc4134f8e535897bd7d452f86e26933f0",
+          "prompt_sha256": "9ffdf97f810c3c91044410cc0d4d3fe36ea0fa49a118a8145756481e28f70d33",
+          "input_tokens": 117,
+          "generated_tokens": 35,
+          "latency_s": 1.3707873988896608
+        }
+      ],
+      "termination": "abstain",
+      "terminal_action": "abstain",
+      "failure": null,
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 3.048229838954285,
+      "action_steps": 1,
+      "tool_executions": 0,
+      "model_calls": 2,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "A triangle has base 14cm, but its height is not stated. Find its exact area.",
+      "baseline_answer": "<reasoning>The height is not stated, so the area cannot be calculated.</reasoning>\n<response>The height is not stated, so the area cannot be calculated.</response>",
+      "evidence_ledger": [],
+      "baseline_model_calls": 2,
+      "revision_generations": [
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\": \"The height is not stated, so the area cannot be calculated.\", \"response\": \"The height is not stated, so the area cannot be calculated.\"}",
+          "raw_sha256": "c295f7c8cec01ee0ab47003c40e10104f246c1d621c2163a020cf0fc20992e24",
+          "prompt_sha256": "b07e18605090828c2868b766f972da8bbc5cdf1c8499fe6ab1c896288dbd0df7",
+          "input_tokens": 221,
+          "generated_tokens": 37,
+          "latency_s": 1.4527986850589514
+        }
+      ],
+      "answer": "<reasoning>The height is not stated, so the area cannot be calculated.</reasoning>\n<response>The height is not stated, so the area cannot be calculated.</response>",
+      "status": "model_revision",
+      "total_model_calls": 3,
+      "revision_latency_s": 1.4546248039696366,
+      "end_to_end_latency_s": 4.502854642923921,
+      "answer_sha256": "3be392fa2b4aade49aa644b5a9ac288068b513fc0620f943a50f7776ef2901b5",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y07",
+    "query": "Try converting 4 kilograms to centimetres with the unit tool. Explain the outcome.",
+    "baseline": {
+      "query": "Try converting 4 kilograms to centimetres with the unit tool. Explain the outcome.",
+      "answer": "<reasoning>The unit tool is not applicable for this task as the unit of measurement is not in the same dimension</reasoning>\n<response>The unit tool is not applicable for this task as the unit of measurement is not in the same dimension</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "The unit tool is not applicable for this task as the unit of measurement is not in the same dimension",
+          "action": {
+            "thought": "The unit tool is not applicable for this task as the unit of measurement is not in the same dimension",
+            "name": "abstain",
+            "arguments": {}
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "ANSWER",
+          "source": "fine_tuned_model",
+          "answer_fields": {
+            "reasoning": "The unit tool is not applicable for this task as the unit of measurement is not in the same dimension",
+            "response": "The unit tool is not applicable for this task as the unit of measurement is not in the same dimension"
+          },
+          "termination": "abstain"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The unit tool is not applicable for this task as the unit of measurement is not in the same dimension\",\"name\":\"abstain\",\"arguments\":{}}",
+          "raw_sha256": "0d6b77aac00ac2b6c9275a8206f9fe69b130b10953f0770e66e8118ddad5b552",
+          "prompt_sha256": "e362c5b1fa6330182917c237a0325d61379acd416797e8b7e79245c231769eb0",
+          "input_tokens": 189,
+          "generated_tokens": 35,
+          "latency_s": 1.3725438609253615
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The unit tool is not applicable for this task as the unit of measurement is not in the same dimension\",\"response\":\"The unit tool is not applicable for this task as the unit of measurement is not in the same dimension\"}",
+          "raw_sha256": "4894331b1065de5e0c01ea88711bcdcc9605491c360340b248c57a4ac3bd7620",
+          "prompt_sha256": "725d1e88a8c086ef1c308aa30db14b2477a011ca3d2c6892fdcb6cbec8193832",
+          "input_tokens": 107,
+          "generated_tokens": 49,
+          "latency_s": 1.9145549638196826
+        }
+      ],
+      "termination": "abstain",
+      "terminal_action": "abstain",
+      "failure": null,
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 3.314047049963847,
+      "action_steps": 1,
+      "tool_executions": 0,
+      "model_calls": 2,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "Try converting 4 kilograms to centimetres with the unit tool. Explain the outcome.",
+      "baseline_answer": "<reasoning>The unit tool is not applicable for this task as the unit of measurement is not in the same dimension</reasoning>\n<response>The unit tool is not applicable for this task as the unit of measurement is not in the same dimension</response>",
+      "evidence_ledger": [],
+      "baseline_model_calls": 2,
+      "revision_generations": [
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The unit tool is not applicable for this task as the unit of measurement is not in the same dimension\",\"response\":\"The unit tool is not applicable for this task as the unit of measurement is not in the same dimension\"}",
+          "raw_sha256": "4894331b1065de5e0c01ea88711bcdcc9605491c360340b248c57a4ac3bd7620",
+          "prompt_sha256": "cd2c2dea3a437e0cd6028c555f719fb2ad88379da8fb731bfffb50f4ccd8d5d3",
+          "input_tokens": 234,
+          "generated_tokens": 49,
+          "latency_s": 1.9200635540764779
+        }
+      ],
+      "answer": "<reasoning>The unit tool is not applicable for this task as the unit of measurement is not in the same dimension</reasoning>\n<response>The unit tool is not applicable for this task as the unit of measurement is not in the same dimension</response>",
+      "status": "model_revision",
+      "total_model_calls": 3,
+      "revision_latency_s": 1.9218634630087763,
+      "end_to_end_latency_s": 5.235910512972623,
+      "answer_sha256": "bf8cf367f7e2dc05d6835fbc2868932d1e431d2bb9199a58b72c224c76a05205",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y08",
+    "query": "A teacher says the probability of an impossible event is 2. Search the teaching notes and explain the correction.",
+    "baseline": {
+      "query": "A teacher says the probability of an impossible event is 2. Search the teaching notes and explain the correction.",
+      "answer": "<reasoning>The agent encountered an execution failure; no verified answer was produced.</reasoning>\n<response>I could not complete this request reliably. Please retry or consult the recorded error.</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "The probability of an impossible event is 0",
+          "action": {
+            "thought": "The probability of an impossible event is 0",
+            "name": "final",
+            "arguments": {}
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "EXECUTION_FAILURE",
+          "error": "GenerationFailure: Incomplete or malformed JSON generation",
+          "source": "application"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The probability of an impossible event is 0\",\"name\":\"final\",\"arguments\":{} }",
+          "raw_sha256": "eb0ee6dbc3b1943e3366d18e8c094779f500045febe45ec5f87bac882225922d",
+          "prompt_sha256": "9f8ebd6c7fa4402858bdd0d585a73c34674448fbc94abb9d177551d720b8f792",
+          "input_tokens": 193,
+          "generated_tokens": 22,
+          "latency_s": 0.8667880559805781
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The probability of an impossible event is 0\",\"response\":\"The probability of an impossible event is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1, inclusive. An impossible event has no chance of occurring, so its probability is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1, inclusive. An impossible event has no chance of occurring, so its probability is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1, inclusive. An impossible event has no chance of occurring, so its probability is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1, inclusive. An impossible event has no chance of occurring, so its probability is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1, inclusive. An impossible event has no chance of occurring, so its probability is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1, inclusive. An impossible event has no chance of occurring, so its probability is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1, inclusive. An impossible event has no chance of occurring, so its probability is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1, inclusive. An impossible event has no chance of occurring, so its probability is 0. The teacher's statement is incorrect. The probability of an impossible event is 0, not 2. This is because the probability of an event is always between 0 and 1,",
+          "raw_sha256": "4dd3f0febfd52f2e6201a2fc124ab21ce18c3e995e3f170df3a8b934d1895d13",
+          "prompt_sha256": "6a7d0ddce1698b521316ed5274bd3354362f8e0fb95b8673a71924e99d618d1c",
+          "input_tokens": 98,
+          "generated_tokens": 512,
+          "latency_s": 20.031861271010712
+        }
+      ],
+      "termination": "execution_failure",
+      "terminal_action": "final",
+      "failure": "GenerationFailure: Incomplete or malformed JSON generation",
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 20.92338023497723,
+      "action_steps": 1,
+      "tool_executions": 0,
+      "model_calls": 2,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "A teacher says the probability of an impossible event is 2. Search the teaching notes and explain the correction.",
+      "baseline_answer": "<reasoning>The agent encountered an execution failure; no verified answer was produced.</reasoning>\n<response>I could not complete this request reliably. Please retry or consult the recorded error.</response>",
+      "evidence_ledger": [],
+      "baseline_model_calls": 2,
+      "revision_generations": [],
+      "answer": "<reasoning>The agent encountered an execution failure; no verified answer was produced.</reasoning>\n<response>I could not complete this request reliably. Please retry or consult the recorded error.</response>",
+      "status": "revision_skipped_failure_or_budget",
+      "total_model_calls": 2,
+      "revision_latency_s": 6.014946848154068e-06,
+      "end_to_end_latency_s": 20.92338624992408,
+      "answer_sha256": "6466aed3b7d398504b8cab522537171da6bc3e5da0f9351839928bf472be1c0f",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y09",
+    "query": "In Python, what is len([3, 6, 9]) and why?",
+    "baseline": {
+      "query": "In Python, what is len([3, 6, 9]) and why?",
+      "answer": "<reasoning>The expression is not valid for the calculator</reasoning>\n<response>The expression is not valid for the calculator. The correct expression is len([3, 6, 9]).</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "The list [3,6,9] has 3 elements",
+          "action": {
+            "thought": "The list [3,6,9] has 3 elements",
+            "name": "calculator",
+            "arguments": {
+              "expression": "len([3, 6, 9])"
+            }
+          },
+          "decision_source": "fine_tuned_model",
+          "executed": true,
+          "observation": {
+            "ok": false,
+            "error": "ValueError: Only numeric constants, parentheses and + - * / are supported"
+          }
+        },
+        {
+          "step": 2,
+          "thought": "The expression is not valid for the calculator",
+          "action": {
+            "thought": "The expression is not valid for the calculator",
+            "name": "clarify",
+            "arguments": {
+              "question": "What is the correct expression for the calculation?"
+            }
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "ANSWER",
+          "source": "fine_tuned_model",
+          "answer_fields": {
+            "reasoning": "The expression is not valid for the calculator",
+            "response": "The expression is not valid for the calculator. The correct expression is len([3, 6, 9])."
+          },
+          "termination": "clarify"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The list [3,6,9] has 3 elements\",\"name\":\"calculator\",\"arguments\":{\"expression\":\"len([3, 6, 9])\"}}",
+          "raw_sha256": "b4240c1bed28a173da343d6a476f17b5bde032170ecebeba61be78c473942679",
+          "prompt_sha256": "e3a59d32046e817a6e4e34db07408ffde08f6d065323d759b0480f3d5c152f69",
+          "input_tokens": 189,
+          "generated_tokens": 38,
+          "latency_s": 1.490116021828726
+        },
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The expression is not valid for the calculator\",\"name\":\"clarify\",\"arguments\":{\"question\":\"What is the correct expression for the calculation?\"}}",
+          "raw_sha256": "d00dc63f7feceb2669d3ccdffe9f156ef34697e55dbbb32a8a46ff7f2c1660aa",
+          "prompt_sha256": "d528551fec9bfa0c9ed63610326def92a171a4c154ebab1ff3e89b9ba778a20c",
+          "input_tokens": 254,
+          "generated_tokens": 32,
+          "latency_s": 1.2543783399742097
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The expression is not valid for the calculator\",\"response\":\"The expression is not valid for the calculator. The correct expression is len([3, 6, 9]).\"}",
+          "raw_sha256": "ca70daa0e856b39bb73f9edf517091b5ceeef7d0afd74f135a96c15df54c7372",
+          "prompt_sha256": "aedb8492881e34fb298fe4b4e83a8d5fd09f6321fe510bd663b3f3bde86d3012",
+          "input_tokens": 169,
+          "generated_tokens": 40,
+          "latency_s": 1.569796189898625
+        }
+      ],
+      "termination": "clarify",
+      "terminal_action": "clarify",
+      "failure": null,
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 4.365521723870188,
+      "action_steps": 2,
+      "tool_executions": 1,
+      "model_calls": 3,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "In Python, what is len([3, 6, 9]) and why?",
+      "baseline_answer": "<reasoning>The expression is not valid for the calculator</reasoning>\n<response>The expression is not valid for the calculator. The correct expression is len([3, 6, 9]).</response>",
+      "evidence_ledger": [
+        {
+          "evidence_id": "E1",
+          "action": {
+            "thought": "The list [3,6,9] has 3 elements",
+            "name": "calculator",
+            "arguments": {
+              "expression": "len([3, 6, 9])"
+            }
+          },
+          "executed": true,
+          "observation": {
+            "ok": false,
+            "error": "ValueError: Only numeric constants, parentheses and + - * / are supported"
+          }
+        }
+      ],
+      "baseline_model_calls": 3,
+      "revision_generations": [
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The expression is not valid for the calculator. The correct expression is len([3, 6, 9]). The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not support the list [3,6,9] as a valid expression. The calculator only supports the expression len([3,6,9]) which is valid. The calculator does not",
+          "raw_sha256": "91695831bd5e3d264068762d235b1e7a39e1fd1aa0a11475f53263fac088c265",
+          "prompt_sha256": "c1d6ba1ceb6eebb0e1e542f3e14d1ca7073d180bd2b7185870ed828036b07392",
+          "input_tokens": 312,
+          "generated_tokens": 512,
+          "latency_s": 19.993037628941238
+        }
+      ],
+      "answer": "<reasoning>The expression is not valid for the calculator</reasoning>\n<response>The expression is not valid for the calculator. The correct expression is len([3, 6, 9]).</response>",
+      "status": "revision_failed_baseline_retained",
+      "revision_error": "GenerationFailure: Incomplete or malformed JSON generation",
+      "total_model_calls": 4,
+      "revision_latency_s": 19.99565874109976,
+      "end_to_end_latency_s": 24.361180464969948,
+      "answer_sha256": "21c54a637274f7c938117fcba0cbc6ad9e386df357aa8d89921453875db98ea1",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  },
+  {
+    "id": "Y10",
+    "query": "A book costs 80 dollars and is discounted by 15%. Use the calculator to find savings and final price.",
+    "baseline": {
+      "query": "A book costs 80 dollars and is discounted by 15%. Use the calculator to find savings and final price.",
+      "answer": "<reasoning>The discount is 24 dollars and the final price is 56 dollars.</reasoning>\n<response>The savings are $24 and the final price is $56.</response>",
+      "trace": [
+        {
+          "step": 1,
+          "thought": "I need to calculate the discount amount and the final price of the book.",
+          "action": {
+            "thought": "I need to calculate the discount amount and the final price of the book.",
+            "name": "calculator",
+            "arguments": {
+              "expression": "(80*15)/100 + 80*15/100"
+            }
+          },
+          "decision_source": "fine_tuned_model",
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "(80*15)/100 + 80*15/100",
+              "value": 24.0
+            }
+          }
+        },
+        {
+          "step": 2,
+          "thought": "The discount is 24 dollars and the final price is 80-24=56 dollars.",
+          "action": {
+            "thought": "The discount is 24 dollars and the final price is 80-24=56 dollars.",
+            "name": "final",
+            "arguments": {}
+          },
+          "decision_source": "fine_tuned_model"
+        },
+        {
+          "event": "ANSWER",
+          "source": "fine_tuned_model",
+          "answer_fields": {
+            "reasoning": "The discount is 24 dollars and the final price is 56 dollars.",
+            "response": "The savings are $24 and the final price is $56."
+          },
+          "termination": "final"
+        }
+      ],
+      "generations": [
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"I need to calculate the discount amount and the final price of the book.\",\"name\":\"calculator\",\"arguments\":{\"expression\":\"(80*15)/100 + 80*15/100\"}}",
+          "raw_sha256": "8a64363912e2930c3ab7ad679f54e29ac273b23ed0cc11a3b89d0eee4fc600f2",
+          "prompt_sha256": "b627eceb90b2792e6fe20a81f9eebd50f203d26ae57ff0b5bbe38fb68627680c",
+          "input_tokens": 196,
+          "generated_tokens": 49,
+          "latency_s": 1.9195125349797308
+        },
+        {
+          "kind": "action",
+          "raw": "{\"thought\":\"The discount is 24 dollars and the final price is 80-24=56 dollars.\",\"name\":\"final\",\"arguments\":{} }",
+          "raw_sha256": "11930f45a2e5ba64fff750ba8dee51f467ffc12b2d7323a3eba64c4d28ac0afb",
+          "prompt_sha256": "4adc7a8e199ab9c7a2896d21473380fb6e39d24f063732bfb36d74160017f288",
+          "input_tokens": 288,
+          "generated_tokens": 35,
+          "latency_s": 1.3702946938574314
+        },
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The discount is 24 dollars and the final price is 56 dollars.\",\"response\":\"The savings are $24 and the final price is $56.\"}",
+          "raw_sha256": "7feec9ae174a8d255e3597dc5a56399393dfdb0267f7cc0c39ee35e86e8e19a8",
+          "prompt_sha256": "20d8b4fc0797ae1dab888bdec0ca2202f0c4d0a05cced5ad93797191ae050bc3",
+          "input_tokens": 206,
+          "generated_tokens": 40,
+          "latency_s": 1.5646784969139844
+        }
+      ],
+      "termination": "final",
+      "terminal_action": "final",
+      "failure": null,
+      "format_ok": true,
+      "format_source": "application serialization of model JSON; failure fallback explicitly labelled",
+      "latency_s": 4.90554433199577,
+      "action_steps": 2,
+      "tool_executions": 1,
+      "model_calls": 3,
+      "max_model_calls": 6
+    },
+    "innovation": {
+      "query": "A book costs 80 dollars and is discounted by 15%. Use the calculator to find savings and final price.",
+      "baseline_answer": "<reasoning>The discount is 24 dollars and the final price is 56 dollars.</reasoning>\n<response>The savings are $24 and the final price is $56.</response>",
+      "evidence_ledger": [
+        {
+          "evidence_id": "E1",
+          "action": {
+            "thought": "I need to calculate the discount amount and the final price of the book.",
+            "name": "calculator",
+            "arguments": {
+              "expression": "(80*15)/100 + 80*15/100"
+            }
+          },
+          "executed": true,
+          "observation": {
+            "ok": true,
+            "result": {
+              "expression": "(80*15)/100 + 80*15/100",
+              "value": 24.0
+            }
+          }
+        }
+      ],
+      "baseline_model_calls": 3,
+      "revision_generations": [
+        {
+          "kind": "answer",
+          "raw": "{\"reasoning\":\"The discount is 15% of 80 dollars, which is 12 dollars. The final price is 80 - 12 = 68 dollars.\",\"response\":\"The savings are $12 and the final price is $68.\"}",
+          "raw_sha256": "500c3886abca3db772ea0c55c7e5bd036069c12fd5734a8c545f86be09de4586",
+          "prompt_sha256": "a5ead5b86242bad14c25c1722c1c3102205a718b40df1d06056b4cbf0c706126",
+          "input_tokens": 344,
+          "generated_tokens": 60,
+          "latency_s": 2.3476353629957885
+        }
+      ],
+      "answer": "<reasoning>The discount is 15% of 80 dollars, which is 12 dollars. The final price is 80 - 12 = 68 dollars.</reasoning>\n<response>The savings are $12 and the final price is $68.</response>",
+      "status": "model_revision",
+      "total_model_calls": 4,
+      "revision_latency_s": 2.349837158806622,
+      "end_to_end_latency_s": 7.255381490802392,
+      "answer_sha256": "84f316a559bdba1c6f3bfab556ad4f1b1e747c91d525dc6845e05a3dae989d86",
+      "limitation": "Same-model revision is not independent verification; no semantic correctness guarantee. Additional compute is disclosed."
+    },
+    "protocol_sha256": "d4553297c96249da08cf43fdd99e3718a08a6e86a79be2953481c85b4e98a601"
+  }
+]

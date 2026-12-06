@@ -1,0 +1,16 @@
+# Install the appropriate torch wheel first, then these requirements.
+torch==2.8.0
+numpy==1.26.4
+transformers==5.20.2
+datasets==5.2.0
+accelerate==1.15.0
+peft==0.21.3
+matplotlib==3.10.9
+rouge-score==0.1.2
+xgrammar==0.2.9
+jsonschema==4.26.0
+ipykernel==6.29.5
+ipython==8.26.0
+huggingface-hub==2.5.0
+safetensors==0.8.0
+psutil==6.0.0

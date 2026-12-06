@@ -1,0 +1,122 @@
+[
+  {
+    "query": "How can I add an item to the end of a Python list?",
+    "relevant": [
+      "C0001",
+      "C0003",
+      "C0004",
+      "C0005",
+      "C0006",
+      "C0008",
+      "C0013",
+      "C0016"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "How do I remove and return the last list item?",
+    "relevant": [
+      "C0001",
+      "C0003",
+      "C0004",
+      "C0009"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "How does a shallow list copy differ from sharing the same list?",
+    "relevant": [
+      "C0002"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "How can a for loop access both index and element?",
+    "relevant": [
+      "C0015"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "Why should I avoid a mutable default argument?",
+    "relevant": [
+      "C0033",
+      "C0034",
+      "C0037",
+      "C0046"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "What do break and continue do inside loops?",
+    "relevant": [
+      "C0023",
+      "C0024"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "How are arbitrary positional arguments collected?",
+    "relevant": [
+      "C0028",
+      "C0029",
+      "C0040",
+      "C0041"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "How do I handle a division by zero exception?",
+    "relevant": [
+      "C0049",
+      "C0053",
+      "C0058"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "When is a finally block executed?",
+    "relevant": [
+      "C0056",
+      "C0057",
+      "C0058"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "How can I deliberately raise an exception?",
+    "relevant": [
+      "C0051",
+      "C0052",
+      "C0053",
+      "C0054",
+      "C0055",
+      "C0056"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "How does median handle an even number of observations?",
+    "relevant": [
+      "C0061",
+      "C0062",
+      "C0064",
+      "C0066",
+      "C0067",
+      "C0077"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  },
+  {
+    "query": "How do sample and population variance differ?",
+    "relevant": [
+      "C0062",
+      "C0069",
+      "C0070",
+      "C0071",
+      "C0072",
+      "C0077"
+    ],
+    "judgment": "Provisional source-anchor screening; full graded relevance adjudication pending"
+  }
+]

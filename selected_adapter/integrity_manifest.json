@@ -1,0 +1,14 @@
+{
+  "archive": "selected_epoch2.zip",
+  "bytes": 13982985,
+  "sha256": "4d410a78bed78e48aa9d4d0c8f721c199a65d813e051cea202753f283fa4b783",
+  "member_sha256": {
+    "README.md": "fc891cc1f1e3a7b903b8bd617c17c49aed348317eb087935f84ecc3fb8205128",
+    "adapter_model.safetensors": "bade9f65e35dada08041aa359808735c3af13d3e4b9957e1d7a05b7dd1af0eaf",
+    "adapter_config.json": "45ca2d9bcca07d4a6485c21c48feb3bb7e5728832fffd3ba9eb07a00a3f326cd",
+    "chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "tokenizer_config.json": "04b1682c59acbd057f4c9072297faa73d56fc9de053094c659cdb4c464f58f86",
+    "tokenizer.json": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+  },
+  "recovery_test": "All six members extracted into a temporary Windows directory and rehashed against the RunBox manifest before inference."
+}

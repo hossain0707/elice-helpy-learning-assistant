@@ -1,0 +1,28 @@
+{
+  "design": "Final bounded development diagnostic, reuse12existing questions and saved A/B comparisons. No fresh A/B reruns.",
+  "limit": {
+    "runs": 12,
+    "max_calls": 72,
+    "generation_tokens": 512,
+    "observation_tokens": 500
+  },
+  "method": "Same full BM25 top-note selection as B. Rank complete verbatim API/section units by query overlap/token cost and greedily pack below500 serialized tokens. Never slice unit text. Keep IDs/titles; retain URLs/section metadata in immutable corpus rather than repeating long URLs in model observations.",
+  "limitations": "Original corpus chunks may already split a definition across notes. Whole-unit selection cannot guarantee completeness across those source boundaries. Oversized units are omitted, never truncated. Empty evidence permitted. This changes selection and presentation as well as length, so causal effects of length alone are not identifiable.",
+  "acceptance": {
+    "correct_min": 5,
+    "explanation_mean_min": 1.75,
+    "evidence_use_mean_min": 0.5,
+    "operational_failures_max": 3,
+    "unsupported_claim_answers_max": 4,
+    "false_abstentions_available_corpus_max": 0,
+    "paired_regressions_vs_A_max": 1,
+    "budget_violations": 0
+  },
+  "decision": "Adopt only if all acceptance thresholds pass. Otherwise close RAG enhancement and retain A. No automatic generation-limit change.",
+  "references": [
+    "https://arxiv.org/abs/2310.04408",
+    "https://arxiv.org/abs/2307.03172"
+  ],
+  "research": "RECOMP motivates extractive selection but trains its compressor; our deterministic packing is distinct and unvalidated. Lost in the Middle motivates testing evidence burden but does not establish effects at our context lengths.",
+  "original_protocol_sha256": "70ad26ac91a52a876462fcc60b790c19149384f7255d985c1f00cf6bf276c39d"
+}

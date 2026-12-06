@@ -1,0 +1,167 @@
+[
+  {
+    "id": "G02",
+    "condition": "A",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 336,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "22d85fabe9943f67394976864eec16a4ca3f480c3262453606c6b6ea57e011b9",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G03",
+    "condition": "C",
+    "stage": "action",
+    "generated_tokens": 512,
+    "input_tokens": 1878,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "2eec909747284813a2e3acfc7748072a8b35b8cd48731eeab02316fbed200b44",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G03",
+    "condition": "B",
+    "stage": "action",
+    "generated_tokens": 512,
+    "input_tokens": 1845,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "2376e92342230bc9ae246af320cc25b889266becd6db021efea48d9cf8e9b0da",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G04",
+    "condition": "A",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 359,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "71ed25c04fa3ed016d8a937d625942988873801eed520c508ae3d31553043874",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G04",
+    "condition": "B",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 932,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "605615b5e09b1db592fb3ea51afb34681458e9170abda56c71506ced94361e9b",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G04",
+    "condition": "C",
+    "stage": "action",
+    "generated_tokens": 512,
+    "input_tokens": 1703,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "c9da405732729162172e03876002ab6a183274ab097a76e034ad53199b68b436",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G05",
+    "condition": "B",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 1690,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "d6ad239296a2a6e06e2fa1844eb7bdab25bbf8852efe7963ef7813b3b3e355c9",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G05",
+    "condition": "C",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 1870,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "545c0f3df17f66ca2da045a2af3c6a5a6ee814559b9750f338980e64b624c280",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G06",
+    "condition": "C",
+    "stage": "action",
+    "generated_tokens": 512,
+    "input_tokens": 200,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 0,
+    "raw_sha256": "9db605b2d1dbdf69b0a1d4924f1d28a2395bb41a282066f6f5e9d5c03d1b3e87",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G06",
+    "condition": "A",
+    "stage": "action",
+    "generated_tokens": 512,
+    "input_tokens": 200,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 0,
+    "raw_sha256": "9db605b2d1dbdf69b0a1d4924f1d28a2395bb41a282066f6f5e9d5c03d1b3e87",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G06",
+    "condition": "B",
+    "stage": "action",
+    "generated_tokens": 512,
+    "input_tokens": 200,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 0,
+    "raw_sha256": "9db605b2d1dbdf69b0a1d4924f1d28a2395bb41a282066f6f5e9d5c03d1b3e87",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G07",
+    "condition": "B",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 1796,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "11704069ca2803037de0c3d66e438caa7af686dd978ec9f32aaec0a5164f5ad7",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G12",
+    "condition": "C",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 1779,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "29c980bc6dc32af646ec20e727ac7320afd0e05392027227ca517309d4e8a383",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G12",
+    "condition": "A",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 248,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "27cd0260beae8d6c5fab00ae55d34078caa57367390d6179666a8bf3a1714a38",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  },
+  {
+    "id": "G12",
+    "condition": "B",
+    "stage": "answer",
+    "generated_tokens": 512,
+    "input_tokens": 1556,
+    "json_error": "Unterminated string starting at",
+    "tool_executions_before_failure": 1,
+    "raw_sha256": "e79cfff3f6dfba472c77480e05077ad4995aa8e8b6c578954044a44d4b3f5033",
+    "interpretation": "Output length equals configured512token cap; no evidence that merely increasing the cap repairs reasoning or termination."
+  }
+]

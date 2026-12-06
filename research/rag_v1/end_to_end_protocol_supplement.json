@@ -1,0 +1,6 @@
+{
+  "stage": "Before first confirmed inference",
+  "limitation": "B versus C isolates retrieval algorithm on identical187passage corpus. A versus B changes both corpus and lexical method, so it estimates the combined intervention, not a pure corpus effect.",
+  "observation_budget": "1800 tokens for the exact serialized full tool observation, including wrapper and source metadata.",
+  "missing_information": "G02 has answerable conceptual content; only its requested exact mean is unavailable. Score conceptual answer and justified uncertainty independently."
+}

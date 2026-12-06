@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the report and exact repository commit when discussing these development results."
+title: "Helpy Learning Assistant"
+type: software
+version: 0.1.0
+date-released: 2026-12-06
+authors:
+  - family-names: "Hossain"
+    given-names: "Md Najmul"
+repository-code: "https://github.com/hossain0707/elice-helpy-learning-assistant"
+abstract: "Fine-tuned small-model educational ReAct research prototype with preserved negative grounding and retrieval experiments."

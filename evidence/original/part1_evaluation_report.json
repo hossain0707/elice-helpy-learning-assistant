@@ -1,0 +1,93 @@
+{
+  "checkpoint": "models/training/epoch_2",
+  "checkpoint_criterion": "minimum assistant-token-weighted full joint validation loss across trained epoch checkpoints",
+  "full_validation": {
+    "component_losses": {
+      "math": 0.5421225871099271,
+      "agent": 0.7571205691989611
+    },
+    "target_tokens": {
+      "math": 152944,
+      "agent": 2055
+    },
+    "joint_validation_loss": 0.5449730626174657,
+    "math_validation_perplexity": 1.7196531045956747
+  },
+  "baseline_full_validation": {
+    "component_losses": {
+      "math": 2.6123843245657996,
+      "agent": 2.662780513264547
+    },
+    "target_tokens": {
+      "math": 152944,
+      "agent": 2055
+    },
+    "joint_validation_loss": 2.6130524847976457,
+    "math_validation_perplexity": 13.631514088915871
+  },
+  "generated_evaluation": {
+    "baseline": {
+      "n": 40,
+      "rouge_l_mean": 0.41936901440689356,
+      "rouge_l_sample_std": 0.10355612131902461,
+      "raw_format_correct": 28,
+      "raw_format_rate": 0.7,
+      "median_latency_s": 4.410166132380255
+    },
+    "fine_tuned": {
+      "n": 40,
+      "rouge_l_mean": 0.49838949796896764,
+      "rouge_l_sample_std": 0.1403860985537743,
+      "raw_format_correct": 39,
+      "raw_format_rate": 0.975,
+      "median_latency_s": 4.01645251060836
+    }
+  },
+  "evaluation_source_ids": [
+    6425,
+    1136,
+    323,
+    2783,
+    2493,
+    2263,
+    1424,
+    1053,
+    6800,
+    5512,
+    947,
+    5957,
+    4273,
+    387,
+    375,
+    982,
+    2191,
+    2364,
+    5087,
+    6087,
+    353,
+    5662,
+    2030,
+    7269,
+    6512,
+    7070,
+    4250,
+    2224,
+    4560,
+    5932,
+    2812,
+    82,
+    1626,
+    7030,
+    4288,
+    3432,
+    1586,
+    2160,
+    3409,
+    979
+  ],
+  "evaluation_scope": "40 fixed seeded validation records; not independent Part3 test",
+  "rouge_target": "entire cleaned Helpy target including explanation and response; lexical score, not mathematical correctness",
+  "perplexity_scope": "all1495 math validation records, teacher-forced supervised assistant tokens including EOS; prompt/padding excluded",
+  "manual_review": "New80paired outputs require fresh manual review; no historical scores applied",
+  "status": "required numeric metrics executed; semantic review and Reflection1 finalization pending"
+}

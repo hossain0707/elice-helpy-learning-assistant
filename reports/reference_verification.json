@@ -1,0 +1,170 @@
+[
+  {
+    "number": 1,
+    "title": "Qwen3 Technical Report",
+    "official_url": "https://arxiv.org/abs/2505.09388",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 2,
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "official_url": "https://arxiv.org/abs/2210.03629",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 3,
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "official_url": "https://arxiv.org/abs/2106.09685",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 4,
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "official_url": "https://arxiv.org/abs/2005.11401",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 5,
+    "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+    "official_url": "https://doi.org/10.1561/1500000019",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Publisher redirect volume/pages inconsistent; omitted"
+  },
+  {
+    "number": 6,
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "official_url": "https://arxiv.org/abs/1908.10084",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 7,
+    "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+    "official_url": "https://arxiv.org/abs/2002.10957",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 8,
+    "title": "Text Embeddings by Weakly-Supervised Contrastive Pre-training",
+    "official_url": "https://arxiv.org/abs/2212.03533",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 9,
+    "title": "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods",
+    "official_url": "https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 10,
+    "title": "Passage Re-ranking with BERT",
+    "official_url": "https://arxiv.org/abs/1901.04085",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 11,
+    "title": "Billion-scale similarity search with GPUs",
+    "official_url": "https://arxiv.org/abs/1702.08734",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 12,
+    "title": "Local Quickstart",
+    "official_url": "https://qdrant.tech/documentation/quickstart/",
+    "checked": "2026-12-06",
+    "source_kind": "official model/documentation",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 13,
+    "title": "XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models",
+    "official_url": "https://arxiv.org/abs/2411.15100",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 14,
+    "title": "Training Verifiers to Solve Math Word Problems",
+    "official_url": "https://arxiv.org/abs/2110.14168",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 15,
+    "title": "RECOMP: Improving Retrieval-Augmented LMs with Compression and Selective Augmentation",
+    "official_url": "https://arxiv.org/abs/2310.04408",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 16,
+    "title": "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+    "official_url": "https://arxiv.org/abs/2104.08663",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 17,
+    "title": "all-MiniLM-L6-v2 Model Card",
+    "official_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+    "checked": "2026-12-06",
+    "source_kind": "official model/documentation",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 18,
+    "title": "e5-small-v2 Model Card",
+    "official_url": "https://huggingface.co/intfloat/e5-small-v2",
+    "checked": "2026-12-06",
+    "source_kind": "official model/documentation",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 19,
+    "title": "ms-marco-MiniLM-L6-v2 Model Card",
+    "official_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
+    "checked": "2026-12-06",
+    "source_kind": "official model/documentation",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 20,
+    "title": "History and License",
+    "official_url": "https://docs.python.org/3/license.html",
+    "checked": "2026-12-06",
+    "source_kind": "official model/documentation",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  },
+  {
+    "number": 21,
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "official_url": "https://arxiv.org/abs/2307.03172",
+    "checked": "2026-12-06",
+    "source_kind": "original publication/arXiv or author/publisher record",
+    "note": "Bibliographic metadata checked; not a replication of published benchmarks"
+  }
+]

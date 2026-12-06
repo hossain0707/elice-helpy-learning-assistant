@@ -1,0 +1,16 @@
+study,condition,question_set,agent_runs,model_calls,correct_answers,denominator,explanation_mean_1to5,operational_failures,mean_latency_s,retrieval_recall3,retrieval_mrr,retrieval_ndcg3,cpu_query_latency_ms,index_bytes,scope
+Grounded ReAct,A,grounded12,12,34,7,12,,2,7.623304712489092,,,,,,paired development; semantic judgments assisted
+Grounded ReAct,B,grounded12,12,41,10,12,,1,6.878632774498935,,,,,,paired development; semantic judgments assisted
+End-to-end RAG,A,rag12 reused for compact,12,33,4,12,1.75,4,15.646001859529255,,,,,,development; not independent across conditions
+End-to-end RAG,B,rag12 reused for compact,12,32,2,12,1.4166666666666667,6,16.051784812957823,,,,,,development; not independent across conditions
+End-to-end RAG,C,rag12 reused for compact,12,31,1,12,1.25,5,14.549648576474283,,,,,,development; not independent across conditions
+Compact RAG,D,rag12 reused for compact,12,33,4,12,1.5833333333333333,2,11.215940533787943,,,,,,development; not independent across conditions
+CPU retrieval,BM25,fixed84 corpus; frozen retrieval12,0,0,,12,,,,0.7680555555555555,0.9166666666666666,0.8481504606958498,0.9988166657421971,,separate passage retrieval; not agent runs
+CPU retrieval,MiniLM dense,fixed84 corpus; frozen retrieval12,0,0,,12,,,,0.6888888888888889,0.875,0.7511553235825662,26.222191666117094,,separate passage retrieval; not agent runs
+CPU retrieval,MiniLM hybrid,fixed84 corpus; frozen retrieval12,0,0,,12,,,,0.6638888888888889,0.9583333333333334,0.8133706055344407,27.475608332072927,,separate passage retrieval; not agent runs
+CPU retrieval,MiniLM reranked,fixed84 corpus; frozen retrieval12,0,0,,12,,,,0.7097222222222223,1.0,0.8865415789358634,2560.4544333333856,,separate passage retrieval; not agent runs
+CPU retrieval,E5 dense,fixed84 corpus; frozen retrieval12,0,0,,12,,,,0.3263888888888889,0.6730769230769231,0.4646310582886077,28.19541666576697,,separate passage retrieval; not agent runs
+CPU retrieval,E5 hybrid,fixed84 corpus; frozen retrieval12,0,0,,12,,,,0.6680555555555555,0.8611111111111112,0.7831866185306464,28.90230833145324,,separate passage retrieval; not agent runs
+CPU storage,numpy,12 corpus-vector probes; 10 repetitions,0,0,,12,,,,,,,0.04345666657172842,129024,separate index lookup; excludes text encoding; not relevance queries
+CPU storage,faiss,12 corpus-vector probes; 10 repetitions,0,0,,12,,,,,,,0.061784999767648216,129069,separate index lookup; excludes text encoding; not relevance queries
+CPU storage,qdrant,12 corpus-vector probes; 10 repetitions,0,0,,12,,,,,,,0.8374408337355513,356944,separate index lookup; excludes text encoding; not relevance queries

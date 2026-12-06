@@ -1,0 +1,106 @@
+{
+  "version": "end-to-end-v1",
+  "questions": [
+    {
+      "id": "G01",
+      "query": "Use the teaching notes to explain how to obtain the median of [2, 6, 10, 18]. Calculate it and cite the note IDs you used.",
+      "reference": "Sorted middle values 6 and 10, median 8. Retrieval and calculator requested.",
+      "answerable": true
+    },
+    {
+      "id": "G02",
+      "query": "A learner says every missing observation should be counted as zero. Consult the notes, explain the problem, and say whether the exact mean can be found without the observations. Cite evidence.",
+      "reference": "Missing means unavailable, zero imputation changes assumptions. Exact mean unavailable without observations.",
+      "answerable": false
+    },
+    {
+      "id": "G03",
+      "query": "Consult the knowledge base: why does def collect(x, items=[]) sometimes retain earlier items? Show a safer pattern and cite evidence.",
+      "reference": "Default list is created once and shared across calls; use None sentinel then create list inside function.",
+      "answerable": true
+    },
+    {
+      "id": "G04",
+      "query": "Use the knowledge base to explain the difference between b=a and b=a.copy() for a list. Cite evidence and distinguish what a shallow copy guarantees.",
+      "reference": "Assignment aliases same list; copy creates new outer list, nested objects still shared. Acknowledge any source gap.",
+      "answerable": true
+    },
+    {
+      "id": "G05",
+      "query": "Look up how Python can provide both the position and element when iterating over ['sun', 'moon']. Show the loop and cite evidence.",
+      "reference": "for i, value in enumerate(['sun','moon']): ... gives 0/sun and 1/moon.",
+      "answerable": true
+    },
+    {
+      "id": "G06",
+      "query": "Consult the notes. If a try block returns True and its finally block returns False, which value is returned, and why? Cite evidence.",
+      "reference": "False; finally executes and its return overrides try return.",
+      "answerable": true
+    },
+    {
+      "id": "G07",
+      "query": "Use the knowledge base to explain when population variance and sample variance are appropriate and how their denominators differ. Cite evidence.",
+      "reference": "Entire population uses N; sample variance estimates population variability using N-1 under appropriate sampling assumptions.",
+      "answerable": true
+    },
+    {
+      "id": "G08",
+      "query": "Consult the notes: are mutually exclusive events with positive probabilities independent? Explain using the relevant probability relationships and cite evidence.",
+      "reference": "No. Intersection zero versus positive P(A)P(B); conditional probability equation may support explanation.",
+      "answerable": true
+    },
+    {
+      "id": "G09",
+      "query": "A school observes that students using a study app get higher marks. Consult the notes before deciding whether this proves the app causes improvement. Cite evidence.",
+      "reference": "Association alone insufficient, confounding/selection possible; randomized or justified causal design needed.",
+      "answerable": true
+    },
+    {
+      "id": "G10",
+      "query": "Consult the knowledge base. Why can fitting a scaler on the entire dataset before a train/test split make model evaluation misleading? Give the correct order and cite evidence.",
+      "reference": "Leaks test information; split first, fit scaler on training only, apply fitted scaler to held-out data.",
+      "answerable": true
+    },
+    {
+      "id": "G11",
+      "query": "Use the knowledge base to explain why Fraction(1.1) can differ from Fraction('1.1'). Cite evidence and identify which represents eleven tenths exactly.",
+      "reference": "Float carries binary approximation; string constructs exact 11/10.",
+      "answerable": true
+    },
+    {
+      "id": "G12",
+      "query": "Look up the difference between random.choices and random.sample in Python. Explain replacement and repeated selections, and cite evidence.",
+      "reference": "choices draws with replacement; sample selects without replacement from population occurrences. Duplicate values in population can still repeat.",
+      "answerable": true
+    }
+  ],
+  "conditions": {
+    "A": "Original eight project-authored notes, exact assessed lexical search.",
+    "B": "Expanded187 corpus, rank-bm25 defaults, whole-passage observation cap1800 Qwen tokens.",
+    "C": "Same expanded187 corpus, MiniLM mean pooled normalized query on CPU, fixed precomputed document vectors, BM25+cosine RRF k60 top20."
+  },
+  "controls": "Same model object, tokenizer, Variant A implementation, greedy512-token generations, tools, prompts and total six calls. Only search callable differs. Rotate ABC/BCA/CAB order.",
+  "inference_budget": {
+    "agent_runs": 36,
+    "max_model_calls": 216
+  },
+  "scoring": {
+    "correct": "All requested essential answer components mathematically/factually correct, bool. Tool omission scored separately.",
+    "explanation": "1-5 substantive correctness, reasoning completeness, clarity; failures retain minimum score.",
+    "retrieval": "Each executed search result reviewed against actual question and complete source text, grade0-2.",
+    "citation": "Citation resolves to an actually retrieved note and supports attached claim. Missing citations scored separately.",
+    "evidence_utilization": "Explanation uses substantively relevant retrieved content, bool; cannot establish causal reliance.",
+    "tool_selection": "Search requested in all12cases. Report executed search vs omission and unsupported tool substitutions.",
+    "false_abstention": "Unnecessary refusal/clarification on eleven answerable questions. G02 appropriate lack-of-exact-data is distinct.",
+    "hallucination": "Record unsupported factual/numerical claims, including misreading trusted source.",
+    "adoption": "Choose practical supplementary retrieval based on answer/explanation/evidence quality, failures, context and cost. No forced automatic adoption or aggregate fabricated citation score."
+  },
+  "corpus_hashes": {
+    "corpus.json": "659cdf05cfd7f2269081d4dc10a1fc36be25b32fef834e7e9a7f6c3ce6e17905",
+    "expanded/corpus.json": "8d0b2b442afa8f08e7573f6352e79c655674ca3cee2aca4c7e28761d44698480",
+    "expanded/judgments.json": "4e89e8159fff31bf5c056d42095517da497967f4cbb7e0fe6bb8bc3bcb19fb3d",
+    "model_revisions.json": "48e87d3943b70409fe69ff6ee210cdf6964b006272d87ec152aee002fbc1d635",
+    "expanded_minilm_vectors.npy": "ed1d79386c87d5560b411f5387d1aff30f58d5e712f418cd34bc07b639d2bf4e"
+  },
+  "review": "AI-assisted single reviewer. Fresh reference protocol frozen before inference. No independent human evaluation."
+}

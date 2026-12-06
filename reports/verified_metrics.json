@@ -1,0 +1,3228 @@
+{
+  "grounded": {
+    "A": {
+      "runs": 12,
+      "correct": 7,
+      "calls": 34,
+      "tools": 11,
+      "failures": 2,
+      "mean_latency_s": 7.623304712489092,
+      "p95_latency_s": 22.79964897595346,
+      "gpu_allocated_gib": 3.317262649536133,
+      "gpu_reserved_gib": 4.177734375,
+      "process_peak_rss_gib": 4.559944152832031,
+      "appropriate_arguments": 8,
+      "argument_denominator": 11
+    },
+    "B": {
+      "runs": 12,
+      "correct": 10,
+      "calls": 41,
+      "tools": 17,
+      "failures": 1,
+      "mean_latency_s": 6.878632774498935,
+      "p95_latency_s": 24.571805510902777,
+      "gpu_allocated_gib": 3.3172669410705566,
+      "gpu_reserved_gib": 4.177734375,
+      "process_peak_rss_gib": 4.559944152832031,
+      "appropriate_arguments": 13,
+      "argument_denominator": 17
+    }
+  },
+  "retrieval": [
+    {
+      "pipeline": "BM25",
+      "n_queries": 12,
+      "recall3": 0.7680555555555555,
+      "mrr": 0.9166666666666666,
+      "ndcg3": 0.8481504606958498,
+      "latency_ms": 0.9988166657421971
+    },
+    {
+      "pipeline": "MiniLM dense",
+      "n_queries": 12,
+      "recall3": 0.6888888888888889,
+      "mrr": 0.875,
+      "ndcg3": 0.7511553235825662,
+      "latency_ms": 26.222191666117094
+    },
+    {
+      "pipeline": "MiniLM hybrid",
+      "n_queries": 12,
+      "recall3": 0.6638888888888889,
+      "mrr": 0.9583333333333334,
+      "ndcg3": 0.8133706055344407,
+      "latency_ms": 27.475608332072927
+    },
+    {
+      "pipeline": "MiniLM reranked",
+      "n_queries": 12,
+      "recall3": 0.7097222222222223,
+      "mrr": 1.0,
+      "ndcg3": 0.8865415789358634,
+      "latency_ms": 2560.4544333333856
+    },
+    {
+      "pipeline": "E5 dense",
+      "n_queries": 12,
+      "recall3": 0.3263888888888889,
+      "mrr": 0.6730769230769231,
+      "ndcg3": 0.4646310582886077,
+      "latency_ms": 28.19541666576697
+    },
+    {
+      "pipeline": "E5 hybrid",
+      "n_queries": 12,
+      "recall3": 0.6680555555555555,
+      "mrr": 0.8611111111111112,
+      "ndcg3": 0.7831866185306464,
+      "latency_ms": 28.90230833145324
+    }
+  ],
+  "rag": {
+    "A": {
+      "runs": 12,
+      "correct": 4,
+      "explanation": 1.75,
+      "evidence_use": 0.25,
+      "relevant_passages": 3,
+      "passages": 18,
+      "failures": 4,
+      "calls": 33,
+      "mean_latency_s": 15.646001859529255,
+      "p95_latency_s": 23.885563753079623,
+      "input_tokens": 11508,
+      "max_input_tokens": 719,
+      "max_observation_tokens": 314,
+      "supported_citations": 1,
+      "explicit_citations": 2,
+      "gpu_allocated_gib": 3.3385744094848633,
+      "cpu_seconds": 181.32778641800004,
+      "generated_tokens": 4787
+    },
+    "B": {
+      "runs": 12,
+      "correct": 2,
+      "explanation": 1.4166666666666667,
+      "evidence_use": 0.4166666666666667,
+      "relevant_passages": 12,
+      "passages": 30,
+      "failures": 6,
+      "calls": 32,
+      "mean_latency_s": 16.051784812957823,
+      "p95_latency_s": 23.897506239125505,
+      "input_tokens": 33210,
+      "max_input_tokens": 1966,
+      "max_observation_tokens": 1600,
+      "supported_citations": 0,
+      "explicit_citations": 1,
+      "gpu_allocated_gib": 3.5334091186523438,
+      "cpu_seconds": 192.44675994000022,
+      "generated_tokens": 5072
+    },
+    "C": {
+      "runs": 12,
+      "correct": 1,
+      "explanation": 1.25,
+      "evidence_use": 0.3333333333333333,
+      "relevant_passages": 11,
+      "passages": 30,
+      "failures": 5,
+      "calls": 31,
+      "mean_latency_s": 14.549648576474283,
+      "p95_latency_s": 23.906738695921376,
+      "input_tokens": 35093,
+      "max_input_tokens": 2004,
+      "max_observation_tokens": 1758,
+      "supported_citations": 0,
+      "explicit_citations": 1,
+      "gpu_allocated_gib": 3.5392274856567383,
+      "cpu_seconds": 182.555831328,
+      "generated_tokens": 4573
+    }
+  },
+  "compact": {
+    "runs": 12,
+    "correct": 4,
+    "explanation": 1.5833333333333333,
+    "evidence_use": 0.4166666666666667,
+    "failures": 2,
+    "calls": 33,
+    "mean_latency_s": 11.215940533787943,
+    "p95_latency_s": 20.978733770083636,
+    "mean_observation_tokens": 458.27272727272725,
+    "max_observation_tokens": 499,
+    "input_tokens": 18310,
+    "generated_tokens": 3551,
+    "gpu_allocated_gib": 3.45815372467041,
+    "cpu_seconds": 134.59843163100027
+  },
+  "compact_changes": {
+    "accuracy_B_to_D_percentage_points": 16.666666666666668,
+    "failures_B_to_D_absolute": -4,
+    "failures_B_to_D_relative_percent": -66.66666666666667,
+    "latency_B_to_D_seconds": -4.83584427916988,
+    "latency_B_to_D_relative_percent": -30.126520729745508,
+    "input_tokens_B_to_D_relative_percent": -44.86600421559771
+  },
+  "failure_audit": [
+    {
+      "id": "G02",
+      "condition": "A",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G03",
+      "condition": "C",
+      "kind": "action",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G03",
+      "condition": "B",
+      "kind": "action",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G04",
+      "condition": "A",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G04",
+      "condition": "B",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G04",
+      "condition": "C",
+      "kind": "action",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G05",
+      "condition": "B",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G05",
+      "condition": "C",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G06",
+      "condition": "C",
+      "kind": "action",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G06",
+      "condition": "A",
+      "kind": "action",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G06",
+      "condition": "B",
+      "kind": "action",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G07",
+      "condition": "B",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G12",
+      "condition": "C",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G12",
+      "condition": "A",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    },
+    {
+      "id": "G12",
+      "condition": "B",
+      "kind": "answer",
+      "tokens": 512,
+      "error": "Unterminated string starting at"
+    }
+  ],
+  "original_training": {
+    "config": {
+      "model": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "seed": 42,
+      "epochs": 2,
+      "microbatch": 4,
+      "gradient_accumulation": 4,
+      "effective_batch": 16,
+      "learning_rate": 1e-05,
+      "weight_decay": 0.01,
+      "warmup_fraction": 0.03,
+      "schedule": "cosine",
+      "precision": "bf16",
+      "lora_rank": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "max_length": 512
+    },
+    "dataset_artifacts": {
+      "train": {
+        "records": 6280,
+        "sha256": "d76f4f26ce4bb8bc2c7f7a88119b2032b0a7823464e8e3f703141f8af39fe712"
+      },
+      "validation": {
+        "records": 1571,
+        "sha256": "1067c4185bd438b3ed1180d45aaefab297af71ee3b9855b1c0bf459575a81e3e"
+      }
+    },
+    "completed_epochs": 2,
+    "optimizer_updates": 786,
+    "unique_training_turns": 6280,
+    "exposures_per_turn": 2,
+    "actual_supervised_tokens": {
+      "math": 1216760,
+      "agent": 16540
+    },
+    "trainable_parameters": 3211264,
+    "total_parameters": 1723786240,
+    "best_checkpoint": "selected_adapter",
+    "best_checkpoint_relative": "models/training/epoch_2",
+    "best_joint_validation_loss": 0.5449730626174657,
+    "selected_validation": {
+      "component_losses": {
+        "math": 0.5421225871099271,
+        "agent": 0.7571205691989611
+      },
+      "target_tokens": {
+        "math": 152944,
+        "agent": 2055
+      },
+      "joint_validation_loss": 0.5449730626174657,
+      "math_validation_perplexity": 1.7196531045956747
+    },
+    "baseline_validation": {
+      "component_losses": {
+        "math": 2.6123843245657996,
+        "agent": 2.662780513264547
+      },
+      "target_tokens": {
+        "math": 152944,
+        "agent": 2055
+      },
+      "joint_validation_loss": 2.6130524847976457,
+      "math_validation_perplexity": 13.631514088915871
+    },
+    "epoch_results": [
+      {
+        "epoch": 1,
+        "update": 393,
+        "training_loss": 0.8930202836386916,
+        "component_losses": {
+          "math": 0.5520349447278828,
+          "agent": 0.7897680688078386
+        },
+        "target_tokens": {
+          "math": 152944,
+          "agent": 2055
+        },
+        "joint_validation_loss": 0.5551868461594037,
+        "math_validation_perplexity": 1.7367836830941124
+      },
+      {
+        "epoch": 2,
+        "update": 786,
+        "training_loss": 0.5420733617674953,
+        "component_losses": {
+          "math": 0.5421225871099271,
+          "agent": 0.7571205691989611
+        },
+        "target_tokens": {
+          "math": 152944,
+          "agent": 2055
+        },
+        "joint_validation_loss": 0.5449730626174657,
+        "math_validation_perplexity": 1.7196531045956747
+      }
+    ],
+    "training_compute_seconds": 605.4425204636063,
+    "training_stage_wall_seconds": 706.2842106111348,
+    "peak_allocated_gib": 12.0640287399292,
+    "peak_reserved_gib": 28.46484375,
+    "status": "training completed; generated evaluation and manual correctness review pending"
+  },
+  "original_part1": {
+    "checkpoint": "models/training/epoch_2",
+    "checkpoint_criterion": "minimum assistant-token-weighted full joint validation loss across trained epoch checkpoints",
+    "full_validation": {
+      "component_losses": {
+        "math": 0.5421225871099271,
+        "agent": 0.7571205691989611
+      },
+      "target_tokens": {
+        "math": 152944,
+        "agent": 2055
+      },
+      "joint_validation_loss": 0.5449730626174657,
+      "math_validation_perplexity": 1.7196531045956747
+    },
+    "baseline_full_validation": {
+      "component_losses": {
+        "math": 2.6123843245657996,
+        "agent": 2.662780513264547
+      },
+      "target_tokens": {
+        "math": 152944,
+        "agent": 2055
+      },
+      "joint_validation_loss": 2.6130524847976457,
+      "math_validation_perplexity": 13.631514088915871
+    },
+    "generated_evaluation": {
+      "baseline": {
+        "n": 40,
+        "rouge_l_mean": 0.41936901440689356,
+        "rouge_l_sample_std": 0.10355612131902461,
+        "raw_format_correct": 28,
+        "raw_format_rate": 0.7,
+        "median_latency_s": 4.410166132380255
+      },
+      "fine_tuned": {
+        "n": 40,
+        "rouge_l_mean": 0.49838949796896764,
+        "rouge_l_sample_std": 0.1403860985537743,
+        "raw_format_correct": 39,
+        "raw_format_rate": 0.975,
+        "median_latency_s": 4.01645251060836
+      }
+    },
+    "evaluation_source_ids": [
+      6425,
+      1136,
+      323,
+      2783,
+      2493,
+      2263,
+      1424,
+      1053,
+      6800,
+      5512,
+      947,
+      5957,
+      4273,
+      387,
+      375,
+      982,
+      2191,
+      2364,
+      5087,
+      6087,
+      353,
+      5662,
+      2030,
+      7269,
+      6512,
+      7070,
+      4250,
+      2224,
+      4560,
+      5932,
+      2812,
+      82,
+      1626,
+      7030,
+      4288,
+      3432,
+      1586,
+      2160,
+      3409,
+      979
+    ],
+    "evaluation_scope": "40 fixed seeded validation records; not independent Part3 test",
+    "rouge_target": "entire cleaned Helpy target including explanation and response; lexical score, not mathematical correctness",
+    "perplexity_scope": "all1495 math validation records, teacher-forced supervised assistant tokens including EOS; prompt/padding excluded",
+    "manual_review": "New80paired outputs require fresh manual review; no historical scores applied",
+    "status": "required numeric metrics executed; semantic review and Reflection1 finalization pending"
+  },
+  "original_semantic": {
+    "unchanged_qwen3": {
+      "total": 40,
+      "strict_source_agreement": 30,
+      "resolved_source_cases": 37,
+      "resolved_mathematical_correct": 29,
+      "explanation_correct": 29,
+      "explanation_incorrect": 8,
+      "explanation_conditional": 3
+    },
+    "fresh_fine_tuned_model": {
+      "total": 40,
+      "strict_source_agreement": 29,
+      "resolved_source_cases": 37,
+      "resolved_mathematical_correct": 29,
+      "explanation_correct": 26,
+      "explanation_incorrect": 12,
+      "explanation_conditional": 2
+    }
+  },
+  "original_agent": {
+    "primary": {
+      "cases": 15,
+      "correct": 6,
+      "accuracy": 0.4,
+      "accuracy_by_difficulty": {
+        "adversarial": {
+          "correct": 1,
+          "total": 5,
+          "accuracy": 0.2
+        },
+        "easy": {
+          "correct": 4,
+          "total": 5,
+          "accuracy": 0.8
+        },
+        "hard": {
+          "correct": 1,
+          "total": 5,
+          "accuracy": 0.2
+        }
+      },
+      "accuracy_by_domain": {
+        "agent_safety": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        },
+        "data_science": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 0.25
+        },
+        "machine_learning": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 0.5
+        },
+        "mathematics": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 0.5
+        },
+        "physics": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6666666666666666
+        },
+        "programming": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 0.5
+        },
+        "scientific_reasoning": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        }
+      },
+      "accuracy_by_scope": {
+        "boundary": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1
+        },
+        "in_scope": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 0.25
+        },
+        "transfer": {
+          "correct": 4,
+          "total": 10,
+          "accuracy": 0.4
+        }
+      },
+      "format_compliance": 1,
+      "mean_faithfulness": 3.2666666666666666,
+      "mean_clarity": 3.3333333333333335,
+      "composite_mean": 0.624,
+      "composite_sample_sd": 0.3015389100691887,
+      "latency_mean_s": 10.427181885717436,
+      "latency_median_s": 9.097446694038808,
+      "latency_sample_sd_s": 5.280081817714735,
+      "latency_p95_nearest_rank_s": 20.089117646915838,
+      "latency_min_s": 4.139160047052428,
+      "latency_max_s": 20.089117646915838,
+      "false_abstentions": 0,
+      "answerable_cases": 14,
+      "false_abstention_rate": 0.0,
+      "false_abstention_ids": [],
+      "operational_failures": 2,
+      "workflow_successes": 3,
+      "max_observed_model_calls": 4,
+      "unknown_model_call_counts": 0,
+      "limitations": [
+        "15purposefully authored cases, not a random population sample; no population generalization or significance claim",
+        "Nearest-rankP95is the maximum for15cases",
+        "Format is application-serialized, including any operational fallback; it does not prove raw model compliance",
+        "Manual scores require single-reviewer judgment; no independent human or inter-rater reliability is implied",
+        "Known model pretraining overlap cannot be ruled out; domain coverage intentionally exceeds mathematical fine-tuning scope"
+      ]
+    },
+    "educational_followup": {
+      "cases": 15,
+      "correct": 9,
+      "accuracy": 0.6,
+      "accuracy_by_difficulty": {
+        "adversarial": {
+          "correct": 2,
+          "total": 5,
+          "accuracy": 0.4
+        },
+        "easy": {
+          "correct": 4,
+          "total": 5,
+          "accuracy": 0.8
+        },
+        "hard": {
+          "correct": 3,
+          "total": 5,
+          "accuracy": 0.6
+        }
+      },
+      "accuracy_by_domain": {
+        "STEM": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6666666666666666
+        },
+        "data_science": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "educational_assistance": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "mathematics": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1
+        },
+        "programming": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 0.5
+        }
+      },
+      "accuracy_by_scope": {
+        "in_scope": {
+          "correct": 5,
+          "total": 7,
+          "accuracy": 0.7142857142857143
+        },
+        "transfer": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5
+        }
+      },
+      "format_compliance": 1,
+      "mean_faithfulness": 3.933333333333333,
+      "mean_clarity": 3.6,
+      "composite_mean": 0.7413333333333334,
+      "composite_sample_sd": 0.29310813866622837,
+      "latency_mean_s": 7.1820850546316555,
+      "latency_median_s": 5.2962177149020135,
+      "latency_sample_sd_s": 5.725930762049182,
+      "latency_p95_nearest_rank_s": 25.04154164902866,
+      "latency_min_s": 2.146320770960301,
+      "latency_max_s": 25.04154164902866,
+      "false_abstentions": 1,
+      "answerable_cases": 13,
+      "false_abstention_rate": 0.07692307692307693,
+      "false_abstention_ids": [
+        "F14"
+      ],
+      "operational_failures": 1,
+      "workflow_successes": 6,
+      "max_observed_model_calls": 4,
+      "unknown_model_call_counts": 0,
+      "limitations": [
+        "15purposefully authored cases, not a random population sample; no population generalization or significance claim",
+        "Nearest-rankP95is the maximum for15cases",
+        "Format is application-serialized, including any operational fallback; it does not prove raw model compliance",
+        "Manual scores require single-reviewer judgment; no independent human or inter-rater reliability is implied",
+        "Known model pretraining overlap cannot be ruled out; domain coverage intentionally exceeds mathematical fine-tuning scope"
+      ]
+    }
+  },
+  "storage": {
+    "faiss": {
+      "build_s": 0.0010891999991144985,
+      "index_bytes": 129069,
+      "mean_query_s": 6.178499976764822e-05
+    },
+    "qdrant": {
+      "build_s": 0.7225286999964737,
+      "index_bytes": 356944,
+      "mean_query_s": 0.0008374408337355514
+    },
+    "numpy": {
+      "index_bytes": 129024,
+      "mean_query_s": 4.345666657172842e-05
+    },
+    "probes": 12,
+    "rows": 84,
+    "top3_equivalence": true,
+    "process_rss_bytes": 106463232
+  },
+  "compact_acceptance": {
+    "correct_min": false,
+    "explanation_min": false,
+    "evidence_use_min": false,
+    "operational_max": true,
+    "unsupported_max": true,
+    "false_abstention_max": false,
+    "paired_regressions_max": true,
+    "budgets": true
+  },
+  "sources": [
+    {
+      "path": "enhancements/compact_v1/metrics.json",
+      "sha256": "42e8cb015f3cbcd110e8ab4d7da254b08f01d3eb5ece974975b492c05414d83e"
+    },
+    {
+      "path": "enhancements/compact_v1/records.json",
+      "sha256": "e61dd55704fc7ef1984d094ea024ecf13dcc689c2de1d6ca2a28503431b2d371"
+    },
+    {
+      "path": "enhancements/compact_v1/semantic_review.json",
+      "sha256": "677376c45dba9078399c1fbbfddb133ec83e7979a4b6101a54f9a1cf30726b53"
+    },
+    {
+      "path": "enhancements/rag_v1/e5_results.json",
+      "sha256": "342c4bc88e1d9958ae82ba86f9dc239425c68fee617ecda7c12999570351ab8f"
+    },
+    {
+      "path": "enhancements/rag_v1/end_to_end_metrics.json",
+      "sha256": "68b19ab6adaecd991177cc48eb303822e6ee36cea5c470463806bc794f63b59e"
+    },
+    {
+      "path": "enhancements/rag_v1/end_to_end_records.json",
+      "sha256": "27ba474db291f600955b5ddb55a7a61657bf1f19e0b47d84e8e42fae3d151a9b"
+    },
+    {
+      "path": "enhancements/rag_v1/end_to_end_semantic_review.json",
+      "sha256": "55dded3a246530bb03f91fb6c592cb48a672efba23ec51dd4727e638f4de98ce"
+    },
+    {
+      "path": "enhancements/rag_v1/minilm_results.json",
+      "sha256": "aa06bb4e529c971b7849839eaaf35b6920a8afd8b9f6d1ee0693535eec588ae8"
+    },
+    {
+      "path": "enhancements/rag_v1/passage_judgments.json",
+      "sha256": "2d0095564988a9ab71669fbff9953531c6dfd1eeca5278a993bd6113109ea5a4"
+    },
+    {
+      "path": "enhancements/rag_v1/storage_results.json",
+      "sha256": "80f80e75e3045ca955c8a89b71d6de669bbf989fa4e2fca859de8c077989a94c"
+    },
+    {
+      "path": "enhancements/v1/backup_receipt.json",
+      "sha256": "4d6f844e4e9678c5725be147908db19a4f32a7c059582cf13b57eda2473a33d0"
+    },
+    {
+      "path": "enhancements/v1/paired_records.json",
+      "sha256": "4f79b7803baf4cf659fbb42c021342d9ccc6683c6ca3ff5938512bdc887a979c"
+    },
+    {
+      "path": "evidence/fresh_run/part1_evaluation_report.json",
+      "sha256": "4483c9b956534e0dad91297ef8a9d86668f86d78c7fae1cb261a179440b2d757"
+    },
+    {
+      "path": "evidence/fresh_run/part1_generations.json",
+      "sha256": "bb13ce187801f1d5db410ea115ad9b4ca737d440f2aad865dec2794264d36a81"
+    },
+    {
+      "path": "evidence/fresh_run/part1_semantic_metrics.json",
+      "sha256": "47aae051a489fa5d0d2a48cac3c4927a123ed6138b6cb393cde898f47b97cfa9"
+    },
+    {
+      "path": "evidence/fresh_run/part3_metrics.json",
+      "sha256": "c1afd1160ab1fdd6df7886f21b2ac453a10c3ea981922d5eca45b80651a7a4a3"
+    },
+    {
+      "path": "evidence/fresh_run/part3_records.json",
+      "sha256": "42600a883216a3270a32539fa44c502dace784cbec64e3c90ec815e0a657dff9"
+    },
+    {
+      "path": "evidence/fresh_run/part4_pairs.json",
+      "sha256": "c420e503aa12c0dcfbac1937e053bf6fdf1c1d9125ca24bc4ce1e4b679a611d7"
+    },
+    {
+      "path": "evidence/fresh_run/semantic_review.json",
+      "sha256": "c5d8f52c90a552c0d4370c90a68139a2505183e4486b11c19e5c11d42a7591d5"
+    },
+    {
+      "path": "evidence/fresh_run/training_report.json",
+      "sha256": "bad48ce9b15b8684cce3b7d6cee461fa195d5bb84ab7bfcd1f4284bc6638565e"
+    }
+  ],
+  "check_count": 606,
+  "checks": [
+    {
+      "check": "Grounded unique24",
+      "passed": true
+    },
+    {
+      "check": "ground-1-A-1-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-1-A-2-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-1-A-3-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-2-A-4-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-2-A-5-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-2-A-6-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-3-A-7-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-3-A-8-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-3-A-9-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-3-A-10-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-4-A-11-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-4-A-12-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-4-A-13-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-5-A-14-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-5-A-15-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-5-A-16-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-5-A-17-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-6-A-18-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-6-A-19-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-7-A-20-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-7-A-21-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-8-A-22-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-8-A-23-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-8-A-24-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-9-A-25-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-9-A-26-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-9-A-27-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-10-A-28-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-10-A-29-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-11-A-30-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-A-31-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-A-32-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-A-33-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-A-34-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-1-B-35-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-1-B-36-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-1-B-37-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-2-B-38-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-2-B-39-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-2-B-40-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-3-B-41-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-3-B-42-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-3-B-43-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-4-B-44-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-4-B-45-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-4-B-46-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-4-B-47-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-4-B-48-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-5-B-49-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-5-B-50-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-6-B-51-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-6-B-52-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-7-B-53-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-7-B-54-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-7-B-55-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-7-B-56-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-7-B-57-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-8-B-58-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-8-B-59-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-8-B-60-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-9-B-61-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-9-B-62-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-9-B-63-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-10-B-64-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-10-B-65-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-10-B-66-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-11-B-67-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-11-B-68-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-11-B-69-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-11-B-70-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-B-71-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-B-72-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-B-73-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-B-74-raw",
+      "passed": true
+    },
+    {
+      "check": "ground-12-B-75-raw",
+      "passed": true
+    },
+    {
+      "check": "Grounded historical arguments",
+      "passed": true
+    },
+    {
+      "check": "Grounded calls75",
+      "passed": true
+    },
+    {
+      "check": "Grounded references actually zero",
+      "passed": true
+    },
+    {
+      "check": "Judgment corpus hash",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall380",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr81",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg382",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall383",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr84",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg385",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall386",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr87",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg388",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall389",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr90",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg391",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall392",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr93",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg394",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall395",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr96",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg397",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall398",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr99",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg3100",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall3101",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr102",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg3103",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall3104",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr105",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg3106",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall3107",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr108",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg3109",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall3110",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr111",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg3112",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25recall3113",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25mrr114",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonbm25ndcg3115",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3116",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr117",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3118",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3119",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr120",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3121",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3122",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr123",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3124",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3125",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr126",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3127",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3128",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr129",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3130",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3131",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr132",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3133",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3134",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr135",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3136",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3137",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr138",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3139",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3140",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr141",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3142",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3143",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr144",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3145",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3146",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr147",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3148",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondenserecall3149",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensemrr150",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsondensendcg3151",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3152",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr153",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3154",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3155",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr156",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3157",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3158",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr159",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3160",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3161",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr162",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3163",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3164",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr165",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3166",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3167",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr168",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3169",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3170",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr171",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3172",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3173",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr174",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3175",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3176",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr177",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3178",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3179",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr180",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3181",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3182",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr183",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3184",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridrecall3185",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridmrr186",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonhybridndcg3187",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3188",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr189",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3190",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3191",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr192",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3193",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3194",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr195",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3196",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3197",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr198",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3199",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3200",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr201",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3202",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3203",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr204",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3205",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3206",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr207",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3208",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3209",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr210",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3211",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3212",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr213",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3214",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3215",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr216",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3217",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3218",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr219",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3220",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedrecall3221",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedmrr222",
+      "passed": true
+    },
+    {
+      "check": "minilm_results.jsonrerankedndcg3223",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3224",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr225",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3226",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3227",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr228",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3229",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3230",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr231",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3232",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3233",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr234",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3235",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3236",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr237",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3238",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3239",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr240",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3241",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3242",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr243",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3244",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3245",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr246",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3247",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3248",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr249",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3250",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3251",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr252",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3253",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3254",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr255",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3256",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondenserecall3257",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensemrr258",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsondensendcg3259",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3260",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr261",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3262",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3263",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr264",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3265",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3266",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr267",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3268",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3269",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr270",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3271",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3272",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr273",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3274",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3275",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr276",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3277",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3278",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr279",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3280",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3281",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr282",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3283",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3284",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr285",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3286",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3287",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr288",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3289",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3290",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr291",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3292",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridrecall3293",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridmrr294",
+      "passed": true
+    },
+    {
+      "check": "e5_results.jsonhybridndcg3295",
+      "passed": true
+    },
+    {
+      "check": "rag answer G01A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 297",
+      "passed": true
+    },
+    {
+      "check": "rag raw 298",
+      "passed": true
+    },
+    {
+      "check": "rag raw 299",
+      "passed": true
+    },
+    {
+      "check": "rag answer G02A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 301",
+      "passed": true
+    },
+    {
+      "check": "rag raw 302",
+      "passed": true
+    },
+    {
+      "check": "rag raw 303",
+      "passed": true
+    },
+    {
+      "check": "rag answer G03A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 305",
+      "passed": true
+    },
+    {
+      "check": "rag raw 306",
+      "passed": true
+    },
+    {
+      "check": "rag raw 307",
+      "passed": true
+    },
+    {
+      "check": "rag answer G04A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 309",
+      "passed": true
+    },
+    {
+      "check": "rag raw 310",
+      "passed": true
+    },
+    {
+      "check": "rag raw 311",
+      "passed": true
+    },
+    {
+      "check": "rag answer G05A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 313",
+      "passed": true
+    },
+    {
+      "check": "rag raw 314",
+      "passed": true
+    },
+    {
+      "check": "rag raw 315",
+      "passed": true
+    },
+    {
+      "check": "rag answer G06A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 317",
+      "passed": true
+    },
+    {
+      "check": "rag answer G07A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 319",
+      "passed": true
+    },
+    {
+      "check": "rag raw 320",
+      "passed": true
+    },
+    {
+      "check": "rag raw 321",
+      "passed": true
+    },
+    {
+      "check": "rag answer G08A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 323",
+      "passed": true
+    },
+    {
+      "check": "rag raw 324",
+      "passed": true
+    },
+    {
+      "check": "rag raw 325",
+      "passed": true
+    },
+    {
+      "check": "rag answer G09A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 327",
+      "passed": true
+    },
+    {
+      "check": "rag raw 328",
+      "passed": true
+    },
+    {
+      "check": "rag raw 329",
+      "passed": true
+    },
+    {
+      "check": "rag answer G10A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 331",
+      "passed": true
+    },
+    {
+      "check": "rag raw 332",
+      "passed": true
+    },
+    {
+      "check": "rag raw 333",
+      "passed": true
+    },
+    {
+      "check": "rag answer G11A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 335",
+      "passed": true
+    },
+    {
+      "check": "rag raw 336",
+      "passed": true
+    },
+    {
+      "check": "rag answer G12A",
+      "passed": true
+    },
+    {
+      "check": "rag raw 338",
+      "passed": true
+    },
+    {
+      "check": "rag raw 339",
+      "passed": true
+    },
+    {
+      "check": "rag raw 340",
+      "passed": true
+    },
+    {
+      "check": "rag saved A",
+      "passed": true
+    },
+    {
+      "check": "rag answer G01B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 343",
+      "passed": true
+    },
+    {
+      "check": "rag raw 344",
+      "passed": true
+    },
+    {
+      "check": "rag raw 345",
+      "passed": true
+    },
+    {
+      "check": "rag answer G02B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 347",
+      "passed": true
+    },
+    {
+      "check": "rag raw 348",
+      "passed": true
+    },
+    {
+      "check": "rag raw 349",
+      "passed": true
+    },
+    {
+      "check": "rag answer G03B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 351",
+      "passed": true
+    },
+    {
+      "check": "rag raw 352",
+      "passed": true
+    },
+    {
+      "check": "rag answer G04B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 354",
+      "passed": true
+    },
+    {
+      "check": "rag raw 355",
+      "passed": true
+    },
+    {
+      "check": "rag raw 356",
+      "passed": true
+    },
+    {
+      "check": "rag answer G05B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 358",
+      "passed": true
+    },
+    {
+      "check": "rag raw 359",
+      "passed": true
+    },
+    {
+      "check": "rag raw 360",
+      "passed": true
+    },
+    {
+      "check": "rag answer G06B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 362",
+      "passed": true
+    },
+    {
+      "check": "rag answer G07B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 364",
+      "passed": true
+    },
+    {
+      "check": "rag raw 365",
+      "passed": true
+    },
+    {
+      "check": "rag raw 366",
+      "passed": true
+    },
+    {
+      "check": "rag answer G08B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 368",
+      "passed": true
+    },
+    {
+      "check": "rag raw 369",
+      "passed": true
+    },
+    {
+      "check": "rag raw 370",
+      "passed": true
+    },
+    {
+      "check": "rag answer G09B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 372",
+      "passed": true
+    },
+    {
+      "check": "rag raw 373",
+      "passed": true
+    },
+    {
+      "check": "rag raw 374",
+      "passed": true
+    },
+    {
+      "check": "rag answer G10B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 376",
+      "passed": true
+    },
+    {
+      "check": "rag raw 377",
+      "passed": true
+    },
+    {
+      "check": "rag raw 378",
+      "passed": true
+    },
+    {
+      "check": "rag answer G11B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 380",
+      "passed": true
+    },
+    {
+      "check": "rag raw 381",
+      "passed": true
+    },
+    {
+      "check": "rag answer G12B",
+      "passed": true
+    },
+    {
+      "check": "rag raw 383",
+      "passed": true
+    },
+    {
+      "check": "rag raw 384",
+      "passed": true
+    },
+    {
+      "check": "rag raw 385",
+      "passed": true
+    },
+    {
+      "check": "rag saved B",
+      "passed": true
+    },
+    {
+      "check": "rag answer G01C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 388",
+      "passed": true
+    },
+    {
+      "check": "rag raw 389",
+      "passed": true
+    },
+    {
+      "check": "rag raw 390",
+      "passed": true
+    },
+    {
+      "check": "rag answer G02C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 392",
+      "passed": true
+    },
+    {
+      "check": "rag raw 393",
+      "passed": true
+    },
+    {
+      "check": "rag raw 394",
+      "passed": true
+    },
+    {
+      "check": "rag answer G03C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 396",
+      "passed": true
+    },
+    {
+      "check": "rag raw 397",
+      "passed": true
+    },
+    {
+      "check": "rag answer G04C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 399",
+      "passed": true
+    },
+    {
+      "check": "rag raw 400",
+      "passed": true
+    },
+    {
+      "check": "rag answer G05C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 402",
+      "passed": true
+    },
+    {
+      "check": "rag raw 403",
+      "passed": true
+    },
+    {
+      "check": "rag raw 404",
+      "passed": true
+    },
+    {
+      "check": "rag answer G06C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 406",
+      "passed": true
+    },
+    {
+      "check": "rag answer G07C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 408",
+      "passed": true
+    },
+    {
+      "check": "rag raw 409",
+      "passed": true
+    },
+    {
+      "check": "rag raw 410",
+      "passed": true
+    },
+    {
+      "check": "rag answer G08C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 412",
+      "passed": true
+    },
+    {
+      "check": "rag raw 413",
+      "passed": true
+    },
+    {
+      "check": "rag raw 414",
+      "passed": true
+    },
+    {
+      "check": "rag answer G09C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 416",
+      "passed": true
+    },
+    {
+      "check": "rag raw 417",
+      "passed": true
+    },
+    {
+      "check": "rag raw 418",
+      "passed": true
+    },
+    {
+      "check": "rag answer G10C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 420",
+      "passed": true
+    },
+    {
+      "check": "rag raw 421",
+      "passed": true
+    },
+    {
+      "check": "rag raw 422",
+      "passed": true
+    },
+    {
+      "check": "rag answer G11C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 424",
+      "passed": true
+    },
+    {
+      "check": "rag raw 425",
+      "passed": true
+    },
+    {
+      "check": "rag answer G12C",
+      "passed": true
+    },
+    {
+      "check": "rag raw 427",
+      "passed": true
+    },
+    {
+      "check": "rag raw 428",
+      "passed": true
+    },
+    {
+      "check": "rag raw 429",
+      "passed": true
+    },
+    {
+      "check": "rag saved C",
+      "passed": true
+    },
+    {
+      "check": "compact answer G01",
+      "passed": true
+    },
+    {
+      "check": "compact raw 432",
+      "passed": true
+    },
+    {
+      "check": "compact raw 433",
+      "passed": true
+    },
+    {
+      "check": "compact raw 434",
+      "passed": true
+    },
+    {
+      "check": "compact raw 435",
+      "passed": true
+    },
+    {
+      "check": "compact answer G02",
+      "passed": true
+    },
+    {
+      "check": "compact raw 437",
+      "passed": true
+    },
+    {
+      "check": "compact raw 438",
+      "passed": true
+    },
+    {
+      "check": "compact raw 439",
+      "passed": true
+    },
+    {
+      "check": "compact answer G03",
+      "passed": true
+    },
+    {
+      "check": "compact raw 441",
+      "passed": true
+    },
+    {
+      "check": "compact raw 442",
+      "passed": true
+    },
+    {
+      "check": "compact answer G04",
+      "passed": true
+    },
+    {
+      "check": "compact raw 444",
+      "passed": true
+    },
+    {
+      "check": "compact raw 445",
+      "passed": true
+    },
+    {
+      "check": "compact raw 446",
+      "passed": true
+    },
+    {
+      "check": "compact answer G05",
+      "passed": true
+    },
+    {
+      "check": "compact raw 448",
+      "passed": true
+    },
+    {
+      "check": "compact raw 449",
+      "passed": true
+    },
+    {
+      "check": "compact raw 450",
+      "passed": true
+    },
+    {
+      "check": "compact answer G06",
+      "passed": true
+    },
+    {
+      "check": "compact raw 452",
+      "passed": true
+    },
+    {
+      "check": "compact answer G07",
+      "passed": true
+    },
+    {
+      "check": "compact raw 454",
+      "passed": true
+    },
+    {
+      "check": "compact raw 455",
+      "passed": true
+    },
+    {
+      "check": "compact raw 456",
+      "passed": true
+    },
+    {
+      "check": "compact answer G08",
+      "passed": true
+    },
+    {
+      "check": "compact raw 458",
+      "passed": true
+    },
+    {
+      "check": "compact raw 459",
+      "passed": true
+    },
+    {
+      "check": "compact raw 460",
+      "passed": true
+    },
+    {
+      "check": "compact answer G09",
+      "passed": true
+    },
+    {
+      "check": "compact raw 462",
+      "passed": true
+    },
+    {
+      "check": "compact raw 463",
+      "passed": true
+    },
+    {
+      "check": "compact raw 464",
+      "passed": true
+    },
+    {
+      "check": "compact answer G10",
+      "passed": true
+    },
+    {
+      "check": "compact raw 466",
+      "passed": true
+    },
+    {
+      "check": "compact raw 467",
+      "passed": true
+    },
+    {
+      "check": "compact raw 468",
+      "passed": true
+    },
+    {
+      "check": "compact answer G11",
+      "passed": true
+    },
+    {
+      "check": "compact raw 470",
+      "passed": true
+    },
+    {
+      "check": "compact raw 471",
+      "passed": true
+    },
+    {
+      "check": "compact answer G12",
+      "passed": true
+    },
+    {
+      "check": "compact raw 473",
+      "passed": true
+    },
+    {
+      "check": "compact raw 474",
+      "passed": true
+    },
+    {
+      "check": "compact raw 475",
+      "passed": true
+    },
+    {
+      "check": "compact saved metrics",
+      "passed": true
+    },
+    {
+      "check": "15 previous failures",
+      "passed": true
+    },
+    {
+      "check": "72 runs204calls",
+      "passed": true
+    },
+    {
+      "check": "zip unchanged",
+      "passed": true
+    },
+    {
+      "check": "checkpoint README.md",
+      "passed": true
+    },
+    {
+      "check": "checkpoint adapter_model.safetensors",
+      "passed": true
+    },
+    {
+      "check": "checkpoint adapter_config.json",
+      "passed": true
+    },
+    {
+      "check": "checkpoint chat_template.jinja",
+      "passed": true
+    },
+    {
+      "check": "checkpoint tokenizer_config.json",
+      "passed": true
+    },
+    {
+      "check": "checkpoint tokenizer.json",
+      "passed": true
+    },
+    {
+      "check": "submission unchanged",
+      "passed": true
+    },
+    {
+      "check": "original math output 487",
+      "passed": true
+    },
+    {
+      "check": "original math output 488",
+      "passed": true
+    },
+    {
+      "check": "original math output 489",
+      "passed": true
+    },
+    {
+      "check": "original math output 490",
+      "passed": true
+    },
+    {
+      "check": "original math output 491",
+      "passed": true
+    },
+    {
+      "check": "original math output 492",
+      "passed": true
+    },
+    {
+      "check": "original math output 493",
+      "passed": true
+    },
+    {
+      "check": "original math output 494",
+      "passed": true
+    },
+    {
+      "check": "original math output 495",
+      "passed": true
+    },
+    {
+      "check": "original math output 496",
+      "passed": true
+    },
+    {
+      "check": "original math output 497",
+      "passed": true
+    },
+    {
+      "check": "original math output 498",
+      "passed": true
+    },
+    {
+      "check": "original math output 499",
+      "passed": true
+    },
+    {
+      "check": "original math output 500",
+      "passed": true
+    },
+    {
+      "check": "original math output 501",
+      "passed": true
+    },
+    {
+      "check": "original math output 502",
+      "passed": true
+    },
+    {
+      "check": "original math output 503",
+      "passed": true
+    },
+    {
+      "check": "original math output 504",
+      "passed": true
+    },
+    {
+      "check": "original math output 505",
+      "passed": true
+    },
+    {
+      "check": "original math output 506",
+      "passed": true
+    },
+    {
+      "check": "original math output 507",
+      "passed": true
+    },
+    {
+      "check": "original math output 508",
+      "passed": true
+    },
+    {
+      "check": "original math output 509",
+      "passed": true
+    },
+    {
+      "check": "original math output 510",
+      "passed": true
+    },
+    {
+      "check": "original math output 511",
+      "passed": true
+    },
+    {
+      "check": "original math output 512",
+      "passed": true
+    },
+    {
+      "check": "original math output 513",
+      "passed": true
+    },
+    {
+      "check": "original math output 514",
+      "passed": true
+    },
+    {
+      "check": "original math output 515",
+      "passed": true
+    },
+    {
+      "check": "original math output 516",
+      "passed": true
+    },
+    {
+      "check": "original math output 517",
+      "passed": true
+    },
+    {
+      "check": "original math output 518",
+      "passed": true
+    },
+    {
+      "check": "original math output 519",
+      "passed": true
+    },
+    {
+      "check": "original math output 520",
+      "passed": true
+    },
+    {
+      "check": "original math output 521",
+      "passed": true
+    },
+    {
+      "check": "original math output 522",
+      "passed": true
+    },
+    {
+      "check": "original math output 523",
+      "passed": true
+    },
+    {
+      "check": "original math output 524",
+      "passed": true
+    },
+    {
+      "check": "original math output 525",
+      "passed": true
+    },
+    {
+      "check": "original math output 526",
+      "passed": true
+    },
+    {
+      "check": "original math output 527",
+      "passed": true
+    },
+    {
+      "check": "original math output 528",
+      "passed": true
+    },
+    {
+      "check": "original math output 529",
+      "passed": true
+    },
+    {
+      "check": "original math output 530",
+      "passed": true
+    },
+    {
+      "check": "original math output 531",
+      "passed": true
+    },
+    {
+      "check": "original math output 532",
+      "passed": true
+    },
+    {
+      "check": "original math output 533",
+      "passed": true
+    },
+    {
+      "check": "original math output 534",
+      "passed": true
+    },
+    {
+      "check": "original math output 535",
+      "passed": true
+    },
+    {
+      "check": "original math output 536",
+      "passed": true
+    },
+    {
+      "check": "original math output 537",
+      "passed": true
+    },
+    {
+      "check": "original math output 538",
+      "passed": true
+    },
+    {
+      "check": "original math output 539",
+      "passed": true
+    },
+    {
+      "check": "original math output 540",
+      "passed": true
+    },
+    {
+      "check": "original math output 541",
+      "passed": true
+    },
+    {
+      "check": "original math output 542",
+      "passed": true
+    },
+    {
+      "check": "original math output 543",
+      "passed": true
+    },
+    {
+      "check": "original math output 544",
+      "passed": true
+    },
+    {
+      "check": "original math output 545",
+      "passed": true
+    },
+    {
+      "check": "original math output 546",
+      "passed": true
+    },
+    {
+      "check": "original math output 547",
+      "passed": true
+    },
+    {
+      "check": "original math output 548",
+      "passed": true
+    },
+    {
+      "check": "original math output 549",
+      "passed": true
+    },
+    {
+      "check": "original math output 550",
+      "passed": true
+    },
+    {
+      "check": "original math output 551",
+      "passed": true
+    },
+    {
+      "check": "original math output 552",
+      "passed": true
+    },
+    {
+      "check": "original math output 553",
+      "passed": true
+    },
+    {
+      "check": "original math output 554",
+      "passed": true
+    },
+    {
+      "check": "original math output 555",
+      "passed": true
+    },
+    {
+      "check": "original math output 556",
+      "passed": true
+    },
+    {
+      "check": "original math output 557",
+      "passed": true
+    },
+    {
+      "check": "original math output 558",
+      "passed": true
+    },
+    {
+      "check": "original math output 559",
+      "passed": true
+    },
+    {
+      "check": "original math output 560",
+      "passed": true
+    },
+    {
+      "check": "original math output 561",
+      "passed": true
+    },
+    {
+      "check": "original math output 562",
+      "passed": true
+    },
+    {
+      "check": "original math output 563",
+      "passed": true
+    },
+    {
+      "check": "original math output 564",
+      "passed": true
+    },
+    {
+      "check": "original math output 565",
+      "passed": true
+    },
+    {
+      "check": "original math output 566",
+      "passed": true
+    },
+    {
+      "check": "original math strict unchanged_qwen3",
+      "passed": true
+    },
+    {
+      "check": "original math strict fresh_fine_tuned_model",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T09",
+      "passed": true
+    },
+    {
+      "check": "original agent hash A04",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T08",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T07",
+      "passed": true
+    },
+    {
+      "check": "original agent hash A05",
+      "passed": true
+    },
+    {
+      "check": "original agent hash A03",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T06",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T03",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T10",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T04",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T05",
+      "passed": true
+    },
+    {
+      "check": "original agent hash A02",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T01",
+      "passed": true
+    },
+    {
+      "check": "original agent hash T02",
+      "passed": true
+    },
+    {
+      "check": "original agent hash A01",
+      "passed": true
+    },
+    {
+      "check": "original score primary",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F09",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F14",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F08",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F07",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F15",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F13",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F06",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F03",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F10",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F04",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F05",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F12",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F01",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F02",
+      "passed": true
+    },
+    {
+      "check": "original agent hash F11",
+      "passed": true
+    },
+    {
+      "check": "original score educational_followup",
+      "passed": true
+    },
+    {
+      "check": "original innovation hash bindings",
+      "passed": true
+    },
+    {
+      "check": "original innovation correctness",
+      "passed": true
+    },
+    {
+      "check": "original perplexity",
+      "passed": true
+    },
+    {
+      "check": "original selected criterion",
+      "passed": true
+    },
+    {
+      "check": "original epoch updates",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "config": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "seed": 42,
+    "epochs": 2,
+    "microbatch": 4,
+    "gradient_accumulation": 4,
+    "effective_batch": 16,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "warmup_fraction": 0.03,
+    "schedule": "cosine",
+    "precision": "bf16",
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "max_length": 512
+  },
+  "dataset_artifacts": {
+    "train": {
+      "records": 6280,
+      "sha256": "d76f4f26ce4bb8bc2c7f7a88119b2032b0a7823464e8e3f703141f8af39fe712"
+    },
+    "validation": {
+      "records": 1571,
+      "sha256": "1067c4185bd438b3ed1180d45aaefab297af71ee3b9855b1c0bf459575a81e3e"
+    }
+  },
+  "completed_epochs": 2,
+  "optimizer_updates": 786,
+  "unique_training_turns": 6280,
+  "exposures_per_turn": 2,
+  "actual_supervised_tokens": {
+    "math": 1216760,
+    "agent": 16540
+  },
+  "trainable_parameters": 3211264,
+  "total_parameters": 1723786240,
+  "best_checkpoint_relative": "models/training/epoch_2",
+  "best_joint_validation_loss": 0.5449730626174657,
+  "selected_validation": {
+    "component_losses": {
+      "math": 0.5421225871099271,
+      "agent": 0.7571205691989611
+    },
+    "target_tokens": {
+      "math": 152944,
+      "agent": 2055
+    },
+    "joint_validation_loss": 0.5449730626174657,
+    "math_validation_perplexity": 1.7196531045956747
+  },
+  "baseline_validation": {
+    "component_losses": {
+      "math": 2.6123843245657996,
+      "agent": 2.662780513264547
+    },
+    "target_tokens": {
+      "math": 152944,
+      "agent": 2055
+    },
+    "joint_validation_loss": 2.6130524847976457,
+    "math_validation_perplexity": 13.631514088915871
+  },
+  "epoch_results": [
+    {
+      "epoch": 1,
+      "update": 393,
+      "training_loss": 0.8930202836386916,
+      "component_losses": {
+        "math": 0.5520349447278828,
+        "agent": 0.7897680688078386
+      },
+      "target_tokens": {
+        "math": 152944,
+        "agent": 2055
+      },
+      "joint_validation_loss": 0.5551868461594037,
+      "math_validation_perplexity": 1.7367836830941124
+    },
+    {
+      "epoch": 2,
+      "update": 786,
+      "training_loss": 0.5420733617674953,
+      "component_losses": {
+        "math": 0.5421225871099271,
+        "agent": 0.7571205691989611
+      },
+      "target_tokens": {
+        "math": 152944,
+        "agent": 2055
+      },
+      "joint_validation_loss": 0.5449730626174657,
+      "math_validation_perplexity": 1.7196531045956747
+    }
+  ],
+  "training_compute_seconds": 605.4425204636063,
+  "training_stage_wall_seconds": 706.2842106111348,
+  "peak_allocated_gib": 12.0640287399292,
+  "peak_reserved_gib": 28.46484375,
+  "status": "training completed; generated evaluation and manual correctness review pending"
+}

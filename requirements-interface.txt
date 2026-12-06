@@ -1,0 +1,2 @@
+# Optional widgets; callable fallback remains available.
+ipywidgets==8.1.9

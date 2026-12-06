@@ -1,0 +1,20 @@
+{
+  "unchanged_qwen3": {
+    "total": 40,
+    "strict_source_agreement": 30,
+    "resolved_source_cases": 37,
+    "resolved_mathematical_correct": 29,
+    "explanation_correct": 29,
+    "explanation_incorrect": 8,
+    "explanation_conditional": 3
+  },
+  "fresh_fine_tuned_model": {
+    "total": 40,
+    "strict_source_agreement": 29,
+    "resolved_source_cases": 37,
+    "resolved_mathematical_correct": 29,
+    "explanation_correct": 26,
+    "explanation_incorrect": 12,
+    "explanation_conditional": 2
+  }
+}

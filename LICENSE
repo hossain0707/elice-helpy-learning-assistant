@@ -1,0 +1,7 @@
+Copyright (c) 2026 MD NAJMUL HOSSAIN. All rights reserved for original project code and report material, except where a file explicitly states another license.
+
+Public availability permits inspection through GitHub; it is not a blanket open-source license or grant to reuse confidential assessment material. Contact the author for other reuse permissions.
+
+Third-party materials retain their own licenses: Qwen-derived adapter/tokenizer under the applicable upstream Apache-2.0 terms; GSM8K under MIT; CPython documentation under the retained PSF/historical notices; separately authored expanded-corpus cards under their stated CC BY 4.0 terms. See licenses/ and research/.
+
+Elice names, trademarks and official brand assets belong to Elice, Inc. Copyright (c) 2016-2026 Elice, Inc. All rights reserved in those brand assets. No rights in Elice assessment materials or trademarks are granted by this repository. This independent candidate project is not official Elice software and is not an endorsement by Elice.

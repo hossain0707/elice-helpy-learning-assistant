@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "seed": 42,
+  "max_length": 512,
+  "epochs": 2,
+  "microbatch": 4,
+  "gradient_accumulation": 4,
+  "effective_batch": 16,
+  "learning_rate": 1e-05,
+  "precision": "bf16",
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "selection": "minimum full assistant-token-weighted joint validation loss",
+  "note": "Supporting specification; notebook inline configuration is saved anew in each run."
+}

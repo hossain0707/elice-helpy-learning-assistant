@@ -1,0 +1,422 @@
+[
+  {
+    "case": 1,
+    "variant": "A",
+    "record_sha256": "89f9520fbfc8ebae863dc55fc32860e9212e9fe7e96740f5e222055fc50e7748",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "11*32"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 2,
+    "variant": "A",
+    "record_sha256": "03df88210cd917e2d30f0ba06875c7aa2fd23fa99a8693fe282ff6908e98f82f",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "convert_units",
+        "arguments": {
+          "value": 187,
+          "from_unit": "cm",
+          "to_unit": "m"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 3,
+    "variant": "A",
+    "record_sha256": "472cd0038f08b40f4f975a31cedb9a4e6068e90290f86be73f109eadf1a7294b",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "6*215"
+        },
+        "task_appropriate": true
+      },
+      {
+        "name": "convert_units",
+        "arguments": {
+          "value": 1290,
+          "from_unit": "g",
+          "to_unit": "kg"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 4,
+    "variant": "A",
+    "record_sha256": "5d37e1c13a6a64903df228f669f5d91cff68e7d747e35fcef99aa0d0c9964731",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "convert_units",
+        "arguments": {
+          "value": 5,
+          "from_unit": "g",
+          "to_unit": "kg"
+        },
+        "task_appropriate": false
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 5,
+    "variant": "A",
+    "record_sha256": "2009be7332d5ebcbdad357074c0038bbf3cadeaed570970390cbcdd17eac57e2",
+    "final_correct": false,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "28-7"
+        },
+        "task_appropriate": false
+      },
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "(28-7)/28*100"
+        },
+        "task_appropriate": false
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 6,
+    "variant": "A",
+    "record_sha256": "d4b7d1940667b1f796c5e204372b3f4d1dba8a08eacba218c94e3796415b6af9",
+    "final_correct": false,
+    "tool_judgments": [],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 7,
+    "variant": "A",
+    "record_sha256": "a71f80cb540deffec1afe509f1d53241d9b1277bce4bd7cd695a867ce050f961",
+    "final_correct": false,
+    "tool_judgments": [],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 8,
+    "variant": "A",
+    "record_sha256": "853e7b88c10caa27098844256c8980e620b7f99134d64fe8fa9c35a6f38addee",
+    "final_correct": false,
+    "tool_judgments": [
+      {
+        "name": "convert_units",
+        "arguments": {
+          "value": 27,
+          "from_unit": "cm",
+          "to_unit": "g"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 9,
+    "variant": "A",
+    "record_sha256": "2110a87dc52180edfc50f59214443903736482934c4bec4a50aa5de2b39a3c6d",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "19*14"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 10,
+    "variant": "A",
+    "record_sha256": "3233a2f644c6418290022973cd4f4fa3dfee4f2f82b7774a29b78b3f4547ae8c",
+    "final_correct": true,
+    "tool_judgments": [],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 11,
+    "variant": "A",
+    "record_sha256": "81348ead027a592878704dd5b04990fa10ea9f9617f96e5907480f4305afb1c1",
+    "final_correct": false,
+    "tool_judgments": [],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 12,
+    "variant": "A",
+    "record_sha256": "5e6cbde1b1346a229138721a8d6f318cfb48a722e34c6b8722697d591290464d",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "830 - 230"
+        },
+        "task_appropriate": true
+      },
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "600 / 1000"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 1,
+    "variant": "B",
+    "record_sha256": "0030965d9fdee42a91029e7577f4a547246e5f92fdb9e34e674e53b362dddd5c",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "11*32"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 2,
+    "variant": "B",
+    "record_sha256": "1c084a93011c36936db7a0bf85410204e9b5ba5aedfeb4f67d75a88ee5820c7f",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "convert_units",
+        "arguments": {
+          "value": 187.0,
+          "from_unit": "cm",
+          "to_unit": "m"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 3,
+    "variant": "B",
+    "record_sha256": "606a1f1150a726b6847fdd2b46ac4d39f3f9364e57510e5a798f5268b9374be4",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "6*215"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 4,
+    "variant": "B",
+    "record_sha256": "014d9ac2dcf1b0852a62611b576b9acc901fa8b2621432cb3389851b89d3871a",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "5*360/1000"
+        },
+        "task_appropriate": true
+      },
+      {
+        "name": "convert_units",
+        "arguments": {
+          "value": 1.8,
+          "from_unit": "g",
+          "to_unit": "kg"
+        },
+        "task_appropriate": false
+      },
+      {
+        "name": "search_knowledge_base",
+        "arguments": {
+          "query": "shelf 5 tins 360g 74"
+        },
+        "task_appropriate": false
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 5,
+    "variant": "B",
+    "record_sha256": "489caecb868062867754141cbfb590adf4ef92e77fc1ed12d5ffac0b16b8eeb6",
+    "final_correct": true,
+    "tool_judgments": [],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 6,
+    "variant": "B",
+    "record_sha256": "34135ff1fce4861d717d54e786d516ab983ce41844e0bae13e39e43db47f6a86",
+    "final_correct": false,
+    "tool_judgments": [],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 7,
+    "variant": "B",
+    "record_sha256": "93b44f099d1bac56d8f6f25cedb248591b4dcbe188d6a7faf06025d6435c244f",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "0.35*2"
+        },
+        "task_appropriate": true
+      },
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "0.7+0.35"
+        },
+        "task_appropriate": true
+      },
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "1.05"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 8,
+    "variant": "B",
+    "record_sha256": "71fb261b6c59b90e29702056ae90462f27e439cbcf9bc9979069af6252d7e214",
+    "final_correct": false,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "27*1000/1000"
+        },
+        "task_appropriate": false
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 9,
+    "variant": "B",
+    "record_sha256": "e639008d3fead1b5cadf5059664026a7651f234ed714c4c0533cb198fcf07e35",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "19*14"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 10,
+    "variant": "B",
+    "record_sha256": "a48bb30faa644db43705ee814ccf1a5b5b0f4b703a0e87243c5e248f298b34db",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "1/2 + 1/2"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 11,
+    "variant": "B",
+    "record_sha256": "e2535870848ef771731af5080ee1cd82ac26a6a59ef001286307f3e5c1dfa0f2",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "12*9"
+        },
+        "task_appropriate": true
+      },
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "108"
+        },
+        "task_appropriate": true
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  },
+  {
+    "case": 12,
+    "variant": "B",
+    "record_sha256": "f99a44e16bcb688ddbd2b5b6214a76c442f540ccdb434abafcf5f50bee820579",
+    "final_correct": true,
+    "tool_judgments": [
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "830.0 - 230.0"
+        },
+        "task_appropriate": true
+      },
+      {
+        "name": "calculator",
+        "arguments": {
+          "expression": "600.0 / 1000.0"
+        },
+        "task_appropriate": true
+      },
+      {
+        "name": "convert_units",
+        "arguments": {
+          "value": 0.6,
+          "from_unit": "g",
+          "to_unit": "kg"
+        },
+        "task_appropriate": false
+      }
+    ],
+    "review": "Report audit reproducing prior assisted judgments; not independent human validation"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "decision": "REJECT_COMPACT_RAG_AND_CLOSE_INVESTIGATION",
+  "runs": 12,
+  "model_calls": 33,
+  "generation_cap": 512,
+  "frozen_method_hashes_verified": true,
+  "source_text_verbatim_checked": true,
+  "assessment_changed": false,
+  "checkpoint_backup_sha256": "4d410a78bed78e48aa9d4d0c8f721c199a65d813e051cea202753f283fa4b783"
+}

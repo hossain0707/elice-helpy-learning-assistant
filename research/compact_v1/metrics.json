@@ -1,0 +1,279 @@
+{
+  "correct": 4,
+  "total": 12,
+  "strict_complete_response_sensitivity_correct": 2,
+  "explanation_quality_mean": 1.5833333333333333,
+  "evidence_use_mean": 0.4166666666666667,
+  "operational_failures": 2,
+  "unsupported_claim_answers": 4,
+  "contradiction_answers": 1,
+  "explicit_citations": 2,
+  "supported_citations": 1,
+  "false_availability_abstentions": 1,
+  "model_calls": 33,
+  "max_calls": 4,
+  "mean_latency_s": 11.215940533787943,
+  "p95_latency_s": 20.978733770083636,
+  "mean_generation_s": 11.155719148887632,
+  "mean_retrieval_s": 0.014857922059794268,
+  "mean_observation_tokens": 458.27272727272725,
+  "max_observation_tokens": 499,
+  "sum_input_tokens": 18310,
+  "max_input_tokens": 1487,
+  "generated_tokens": 3551,
+  "cpu_seconds": 134.59843163100027,
+  "gpu_allocated_gib": 3.45815372467041,
+  "gpu_reserved_gib": 4.171875,
+  "process_max_rss_gib": 4.529457092285156,
+  "terminations": {
+    "repeat_guard": 3,
+    "clarify": 3,
+    "execution_failure": 2,
+    "abstain": 2,
+    "final": 2
+  },
+  "generation_lengths": [
+    {
+      "id": "G01",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 161,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 97,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 120,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 117,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 67,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 85,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 105,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 45,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 512,
+          "termination_inferred": "at512token ceiling"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 53,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 36,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 52,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 61,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 94,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 80,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 512,
+          "termination_inferred": "at512token ceiling"
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 50,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 61,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 141,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G08",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 152,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 65,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 116,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G09",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 36,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 36,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 31,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 137,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 137,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 153,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G11",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 24,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 28,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    },
+    {
+      "id": "G12",
+      "generations": [
+        {
+          "kind": "action",
+          "tokens": 43,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "action",
+          "tokens": 42,
+          "termination_inferred": "below512; raw stop token not retained"
+        },
+        {
+          "kind": "answer",
+          "tokens": 102,
+          "termination_inferred": "below512; raw stop token not retained"
+        }
+      ]
+    }
+  ],
+  "gains_vs_A": [
+    "G12"
+  ],
+  "regressions_vs_A": [
+    "G05"
+  ],
+  "acceptance": {
+    "correct_min": false,
+    "explanation_min": false,
+    "evidence_use_min": false,
+    "operational_max": true,
+    "unsupported_max": true,
+    "false_abstention_max": false,
+    "paired_regressions_max": true,
+    "budgets": true
+  },
+  "adopt": false
+}
