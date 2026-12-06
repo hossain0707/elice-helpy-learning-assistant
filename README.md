@@ -2,7 +2,7 @@
 
 A research-driven educational assistant built around **Qwen3-1.7B LoRA fine-tuning**, bounded ReAct orchestration and executable tools. The project connects model adaptation, structured generation, controlled evaluation and resource-aware retrieval research in one inspectable Python repository.
 
-![Python](https://img.shields.io/badge/Python-3.10–3.12-3776ab)
+![Python](https://img.shields.io/badge/Python-3.10_to_3.12-3776ab)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.8.0-ee4c2c)
 ![PEFT](https://img.shields.io/badge/Adaptation-LoRA-007e87)
 [![CPU checks](https://github.com/hossain0707/elice-helpy-learning-assistant/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/hossain0707/elice-helpy-learning-assistant/actions/workflows/verify.yml)
