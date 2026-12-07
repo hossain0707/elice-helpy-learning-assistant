@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "notebook_schema_and_syntax": true,
+    "six_public_download_hashes": true,
+    "valid_cache_no_network": true,
+    "network_failure_atomic": true,
+    "corrupt_cache_rejected": true,
+    "corrupt_download_atomic": true,
+    "all_16_charts_preserved": true,
+    "all_output_objects_unchanged": true
+  },
+  "training": false,
+  "model_inference": false,
+  "viewable_bytes": 2127085,
+  "self_contained_sha256": "3b252115768b7f256a6d00c114627c51f228be9099973779f6df80c00b37e5eb"
+}
