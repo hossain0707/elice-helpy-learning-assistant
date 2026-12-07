@@ -1,0 +1,18 @@
+{
+  "source": "Saved user notebook",
+  "self_contained_bytes": 20787320,
+  "self_contained_sha256": "919e168ee10b96b15ee40bb6ffb7aa94c2ff7e8acfe7bae63c3ea0697a8ce98e",
+  "viewable_bytes": 2153117,
+  "viewable_sha256": "f1ce649c8be2a839263dd1f1a1c6c550af937bf6b94dcccd5bd2a8b52e6cb971",
+  "assessment_outputs_unchanged": true,
+  "checkpoint_manifest_unchanged": true,
+  "ui_matches_tested_source": true,
+  "cpu_ui_contract_tests": 13,
+  "new_inference": false,
+  "training": false,
+  "publication_transformations": [
+    "Replace embedded checkpoint with existing immutable hash-verified downloader in viewable copy only",
+    "Replace live final widget output with explicit static viewing instructions; exact widget output retained in self-contained download",
+    "Omit live widget-state metadata from viewable copy only"
+  ]
+}
