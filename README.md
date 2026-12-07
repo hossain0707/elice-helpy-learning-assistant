@@ -146,7 +146,7 @@ tests/             # deterministic application and verification tests
 
 - **Exact artifacts:** all six selected checkpoint members retain their original SHA-256 values; no full base weights are bundled.
 - **Evidence audit:** file hashes, raw-generation hashes, answer/review bindings, supplementary call budgets, retrieval metric recomputation and checkpoint-selection arithmetic are checked by [verify_evidence.py](scripts/verify_evidence.py). [Exact coverage and exclusions](docs/evidence-guide.md).
-- **Review notebook:** [Helpy_Review.ipynb](notebooks/Helpy_Review.ipynb) displays recorded evidence by default; optional live inference is explicitly disabled until selected.
+- **Complete notebook:** [Elice_Helpy_Learning_Assistant.ipynb](notebook/Elice_Helpy_Learning_Assistant.ipynb) preserves recorded evidence and restores the exact adapter in default INFERENCE mode. REPORT avoids model loading; REPRODUCE requires intentional training authorization.
 - **Training reproduction:** `training/reproduce.py` requires `--authorize-training`. New execution requires its own semantic review. No training starts during installation, import, tests, CI or inference.
 - **Publication checks:** [verification report](docs/REPRODUCIBILITY_REVIEW.md) separates checks run for this proposal from historical GPU/CPU compatibility and published-main CI.
 

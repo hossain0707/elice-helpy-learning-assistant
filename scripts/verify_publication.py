@@ -18,7 +18,7 @@ def main():
         ET.parse(path);svg_count+=1
     readme=(ROOT/'README.md').read_text(encoding='utf-8')
     if '```mermaid\nflowchart LR' not in readme:raise ValueError('Missing architecture diagram source')
-    notebook=json.loads((ROOT/'notebooks/Helpy_Review.ipynb').read_text(encoding='utf-8'))
+    notebook=json.loads((ROOT/'notebook/Elice_Helpy_Learning_Assistant.ipynb').read_text(encoding='utf-8'))
     if notebook['nbformat']!=4:raise ValueError('Unexpected notebook format')
     for cell in notebook['cells']:
         if cell['cell_type']=='code':ast.parse(''.join(cell['source']))
