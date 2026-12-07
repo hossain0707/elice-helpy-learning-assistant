@@ -1,0 +1,10 @@
+{
+  "source": "Actual current Qwen3 live widget session, matched by model id to saved notebook",
+  "questions": 4,
+  "answers": 4,
+  "answer_hash_checks_passed": 4,
+  "all_current_turns_included": true,
+  "new_generations": 0,
+  "assessment_records_unchanged": true,
+  "history_sha256": "5c62eeddb0546070ff2f3424e96b42b342dfa3024a5ea04e18eb9ca370901336"
+}
