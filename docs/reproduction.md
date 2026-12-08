@@ -27,9 +27,27 @@ The public pinned Qwen base is used cache-first or downloaded. The exact adapter
 
 ## Intentional full training
 
+Automatic setup now enforces all direct versions from `requirements.txt`, including loader and kernel support packages. See the [8 December setup review](SETUP_UPDATE_20261208.md) for exact changes and checks. A fully frozen transitive environment is not claimed.
+
 `python training/reproduce.py --authorize-training` performs real dataset download, preparation, two-epoch training and evaluation using the established implementation. Read configs/training.json first. The conservative admission check requires CUDA/BF16 and 30 GiB free VRAM, with at least 20 GiB disk. CPU training is blocked. Without the explicit flag the script exits before downloading or loading any model. No training was initiated for this repository release. New semantic review remains necessary after new generations.
 
 The archived research implementations are inspectable experimental code, not supported alternate runtime backends. Some require their original diagnostic namespace. The public inference entry point uses only Variant A. This is a research prototype with known semantic failures, not a production reliability certification.
+
+## Notebook execution modes
+
+The [viewable notebook](../notebook/Elice_Helpy_Learning_Assistant.ipynb) downloads the exact hash-verified public adapter. The [self-contained notebook](../notebook/Elice_Helpy_Learning_Assistant_SELF_CONTAINED.ipynb) embeds it; public base weights still require network access or a complete cache. Both default to checkpoint-based INFERENCE and keep historical scores separate from new answers.
+
+For intentional notebook reproduction, restart the prepared kernel first, then execute a temporary configuration cell before the execution-selection cell:
+
+```python
+import os
+os.environ["HELPY_EXECUTION_MODE"] = "REPRODUCE"
+os.environ["HELPY_ALLOW_TRAINING"] = "YES"
+# Use the actual path if renamed or outside the kernel working directory:
+# os.environ["HELPY_NOTEBOOK"] = "/absolute/path/to/your-notebook.ipynb"
+```
+
+Continue through the existing cells in order. Alternatively, configure the parent Jupyter environment before restarting and running all cells. Values set only inside a previous kernel do not survive restart. REPORT displays recorded evidence without loading weights but still needs the pinned dependencies. To return to ordinary inference, set `HELPY_EXECUTION_MODE=INFERENCE` and remove `HELPY_ALLOW_TRAINING`.
 
 ## Platform scope
 

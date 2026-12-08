@@ -1,0 +1,29 @@
+{
+  "date_kst": "2026-12-08",
+  "base_commit": "a0a6185935bfc8cc54e863d73af02b7112e89549",
+  "checks": {
+    "Elice_Helpy_Learning_Assistant.ipynb": {
+      "saved_outputs_preserved": true,
+      "metadata_and_adapter_preserved": true,
+      "nbformat_valid": true,
+      "code_compiles_with_warnings_as_errors": true,
+      "core_implementation_ast_preserved": true,
+      "bytes": 2189293,
+      "sha256": "e79d12eb41af1b07a97419ab3fae3fcb59bc566b5a023b45ed999fbd120453c4"
+    },
+    "Elice_Helpy_Learning_Assistant_SELF_CONTAINED.ipynb": {
+      "saved_outputs_preserved": true,
+      "metadata_and_adapter_preserved": true,
+      "nbformat_valid": true,
+      "code_compiles_with_warnings_as_errors": true,
+      "core_implementation_ast_preserved": true,
+      "bytes": 20865371,
+      "sha256": "1de0bf3e4f987bde733b3473543feba7ed1449a42722da845c15b85bc92de5de"
+    }
+  },
+  "local_tests_passed": 13,
+  "hf_release_files_verified": 19,
+  "hf_changes_needed": false,
+  "fresh_training_or_inference": false,
+  "scope": "Setup/publication consistency and recorded evidence; no fresh model execution"
+}

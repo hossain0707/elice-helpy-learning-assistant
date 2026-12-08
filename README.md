@@ -136,7 +136,7 @@ configs/           # measured training configuration
 evidence/original/ # recorded experiments and semantic judgments
 research/          # supplementary protocols, traces, corpora and comparisons
 reports/           # editable report, PDF, charts and machine-readable summaries
-notebooks/         # public evidence review notebook
+notebook/          # viewable and self-contained public implementation notebooks
 docs/              # architecture, model card, reproduction and audit documents
 scripts/           # CPU-only integrity and publication checks
 tests/             # deterministic application and verification tests
@@ -147,6 +147,7 @@ tests/             # deterministic application and verification tests
 - **Exact artifacts:** all six selected checkpoint members retain their original SHA-256 values; no full base weights are bundled.
 - **Evidence audit:** file hashes, raw-generation hashes, answer/review bindings, supplementary call budgets, retrieval metric recomputation and checkpoint-selection arithmetic are checked by [verify_evidence.py](scripts/verify_evidence.py). [Exact coverage and exclusions](docs/evidence-guide.md).
 - **Complete notebook:** [Elice_Helpy_Learning_Assistant.ipynb](notebook/Elice_Helpy_Learning_Assistant.ipynb) preserves recorded evidence and restores the exact adapter in default INFERENCE mode. REPORT avoids model loading; REPRODUCE requires intentional training authorization.
+- **Self-contained download:** [embedded-adapter notebook](notebook/Elice_Helpy_Learning_Assistant_SELF_CONTAINED.ipynb). Both public copies contain setup fixes and reviewer guidance from the [8 December review](docs/SETUP_UPDATE_20261208.md); saved model outputs and scores are unchanged.
 - **Training reproduction:** `training/reproduce.py` requires `--authorize-training`. New execution requires its own semantic review. No training starts during installation, import, tests, CI or inference.
 - **Publication checks:** [verification report](docs/REPRODUCIBILITY_REVIEW.md) separates checks run for this proposal from historical GPU/CPU compatibility and published-main CI.
 

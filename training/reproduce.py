@@ -25,6 +25,8 @@ MODEL_REVISION = '70d244cc86ccca08cf5af4e1e306ecf908b1ad5e'
 RUN_ROOT = PROJECT_ROOT/'artifacts'/(time.strftime('%Y%m%d_%H%M%S')+'_'+uuid.uuid4().hex[:8])
 RUN_ROOT.mkdir(parents=True,exist_ok=False)
 PINS = {'numpy':'1.26.4','transformers':'5.20.2','datasets':'5.2.0','accelerate':'1.15.0','peft':'0.21.3','matplotlib':'3.10.9','rouge-score':'0.1.2','xgrammar':'0.2.9','jsonschema':'4.26.0'}
+# Enforce every direct package version in requirements.txt.
+PINS.update({'huggingface-hub':'2.5.0','safetensors':'0.8.0','psutil':'6.0.0','ipykernel':'6.29.5','ipython':'8.26.0'})
 missing=[]
 for package, version in PINS.items():
     try:
